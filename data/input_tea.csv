@@ -1,0 +1,1105 @@
+﻿Ano;Tipo de Classe;Região Geográfica;Unidade da Federação;Município;Código do Município;Total;Cegueira;Baixa Visão;Surdez;Deficiência Auditiva;Surdocegueira;Deficiência Física;Deficiência Intelectual;Deficiência Múltipla;Transtorno do Espectro Autista;Altas Habilidades / Superdotação
+2022;classe_comum;Nordeste ;Ceará ;Abaiara ;2300101;56;0;3;0;0;0;5;42;3;9;1
+2022;classe_comum;Nordeste ;Ceará ;Acarape ;2300150;121;0;5;1;2;0;6;80;4;33;0
+2022;classe_comum;Nordeste ;Ceará ;Acaraú ;2300200;621;4;19;9;10;0;35;415;20;164;1
+2022;classe_comum;Nordeste ;Ceará ;Acopiara ;2300309;543;3;33;5;10;0;29;367;19;129;0
+2022;classe_comum;Nordeste ;Ceará ;Aiuaba ;2300408;97;0;6;0;1;0;19;53;4;23;0
+2022;classe_comum;Nordeste ;Ceará ;Alcântaras ;2300507;125;1;5;2;1;0;4;97;5;24;0
+2022;classe_comum;Nordeste ;Ceará ;Altaneira ;2300606;80;2;7;1;0;0;8;56;2;13;0
+2022;classe_comum;Nordeste ;Ceará ;Alto Santo ;2300705;130;0;9;2;0;0;15;82;8;39;0
+2022;classe_comum;Nordeste ;Ceará ;Amontada ;2300754;205;3;7;0;12;0;28;116;20;71;0
+2022;classe_comum;Nordeste ;Ceará ;Antonina do Norte ;2300804;67;0;1;0;1;0;3;48;1;15;0
+2022;classe_comum;Nordeste ;Ceará ;Apuiarés ;2300903;75;1;4;1;2;0;7;35;5;33;0
+2022;classe_comum;Nordeste ;Ceará ;Aquiraz ;2301000;669;0;28;8;12;0;60;356;41;271;1
+2022;classe_comum;Nordeste ;Ceará ;Aracati ;2301109;933;2;32;14;24;0;61;589;37;285;3
+2022;classe_comum;Nordeste ;Ceará ;Aracoiaba ;2301208;246;0;24;2;5;0;26;118;17;102;0
+2022;classe_comum;Nordeste ;Ceará ;Ararendá ;2301257;112;0;6;1;0;0;16;84;9;21;0
+2022;classe_comum;Nordeste ;Ceará ;Araripe ;2301307;204;2;7;7;5;0;15;143;13;49;0
+2022;classe_comum;Nordeste ;Ceará ;Aratuba ;2301406;136;1;2;1;4;0;16;74;7;50;1
+2022;classe_comum;Nordeste ;Ceará ;Arneiroz ;2301505;75;1;14;1;0;0;15;46;8;8;0
+2022;classe_comum;Nordeste ;Ceará ;Assaré ;2301604;178;0;7;2;2;0;7;116;7;56;0
+2022;classe_comum;Nordeste ;Ceará ;Aurora ;2301703;145;0;3;4;2;0;10;63;4;86;1
+2022;classe_comum;Nordeste ;Ceará ;Baixio ;2301802;28;0;1;0;0;0;0;23;1;5;0
+2022;classe_comum;Nordeste ;Ceará ;Banabuiú ;2301851;145;0;7;1;4;0;11;93;6;40;0
+2022;classe_comum;Nordeste ;Ceará ;Barbalha ;2301901;897;1;15;5;14;0;33;687;20;178;2
+2022;classe_comum;Nordeste ;Ceará ;Barreira ;2301950;438;0;21;1;5;0;13;340;10;75;1
+2022;classe_comum;Nordeste ;Ceará ;Barro ;2302008;91;1;7;1;3;0;11;49;5;28;0
+2022;classe_comum;Nordeste ;Ceará ;Barroquinha ;2302057;222;0;5;0;7;0;8;149;7;65;0
+2022;classe_comum;Nordeste ;Ceará ;Baturité ;2302107;346;0;11;0;6;0;45;210;13;108;0
+2022;classe_comum;Nordeste ;Ceará ;Beberibe ;2302206;392;3;15;4;11;0;43;250;30;114;0
+2022;classe_comum;Nordeste ;Ceará ;Bela Cruz ;2302305;245;3;15;0;1;0;26;177;19;52;2
+2022;classe_comum;Nordeste ;Ceará ;Boa Viagem ;2302404;745;2;9;6;4;0;31;602;10;116;0
+2022;classe_comum;Nordeste ;Ceará ;Brejo Santo ;2302503;552;0;27;11;15;0;30;427;25;94;0
+2022;classe_comum;Nordeste ;Ceará ;Camocim ;2302602;556;1;11;6;9;0;39;288;13;235;0
+2022;classe_comum;Nordeste ;Ceará ;Campos Sales ;2302701;172;0;6;2;3;0;13;131;10;40;0
+2022;classe_comum;Nordeste ;Ceará ;Canindé ;2302800;870;4;33;13;23;1;79;413;36;381;2
+2022;classe_comum;Nordeste ;Ceará ;Capistrano ;2302909;169;1;3;0;2;1;28;108;10;40;0
+2022;classe_comum;Nordeste ;Ceará ;Caridade ;2303006;162;0;6;5;1;0;16;97;5;56;0
+2022;classe_comum;Nordeste ;Ceará ;Cariré ;2303105;153;0;6;3;1;1;11;113;9;33;0
+2022;classe_comum;Nordeste ;Ceará ;Caririaçu ;2303204;278;1;14;3;8;0;21;200;13;65;1
+2022;classe_comum;Nordeste ;Ceará ;Cariús ;2303303;133;1;10;0;2;0;12;75;7;47;0
+2022;classe_comum;Nordeste ;Ceará ;Carnaubal ;2303402;209;0;8;2;3;0;9;150;9;50;0
+2022;classe_comum;Nordeste ;Ceará ;Cascavel ;2303501;652;3;15;2;15;0;34;287;13;321;0
+2022;classe_comum;Nordeste ;Ceará ;Catarina ;2303600;56;0;1;1;0;0;1;38;1;18;0
+2022;classe_comum;Nordeste ;Ceará ;Catunda ;2303659;155;6;1;6;1;0;15;114;5;20;0
+2022;classe_comum;Nordeste ;Ceará ;Caucaia ;2303709;2565;2;61;31;34;1;237;1227;112;1213;18
+2022;classe_comum;Nordeste ;Ceará ;Cedro ;2303808;239;0;10;1;2;0;19;161;11;64;0
+2022;classe_comum;Nordeste ;Ceará ;Chaval ;2303907;130;0;4;1;1;0;6;69;5;82;0
+2022;classe_comum;Nordeste ;Ceará ;Choró ;2303931;159;0;8;7;3;0;10;79;7;67;2
+2022;classe_comum;Nordeste ;Ceará ;Chorozinho ;2303956;239;0;15;1;5;0;9;142;7;80;1
+2022;classe_comum;Nordeste ;Ceará ;Coreaú ;2304004;364;0;5;4;5;0;21;272;14;75;1
+2022;classe_comum;Nordeste ;Ceará ;Crateús ;2304103;808;3;39;14;8;0;39;590;41;198;1
+2022;classe_comum;Nordeste ;Ceará ;Crato ;2304202;1478;6;41;14;20;0;65;934;35;488;4
+2022;classe_comum;Nordeste ;Ceará ;Croatá ;2304236;151;1;14;2;1;0;22;91;12;32;2
+2022;classe_comum;Nordeste ;Ceará ;Cruz ;2304251;179;2;6;6;5;0;23;63;8;85;1
+2022;classe_comum;Nordeste ;Ceará ;Deputado Irapuan Pinheiro ;2304269;47;0;1;1;0;0;4;34;2;9;0
+2022;classe_comum;Nordeste ;Ceará ;Ereré ;2304277;64;0;0;0;0;0;2;59;2;5;0
+2022;classe_comum;Nordeste ;Ceará ;Eusébio ;2304285;851;1;20;3;12;0;35;513;13;305;5
+2022;classe_comum;Nordeste ;Ceará ;Farias Brito ;2304301;248;0;13;2;3;0;21;161;10;65;0
+2022;classe_comum;Nordeste ;Ceará ;Forquilha ;2304350;365;0;2;2;2;0;6;271;2;93;0
+2022;classe_comum;Nordeste ;Ceará ;Fortaleza ;2304400;16859;39;383;120;258;5;1040;8662;171;6821;117
+2022;classe_comum;Nordeste ;Ceará ;Fortim ;2304459;171;0;5;1;5;0;23;112;14;39;1
+2022;classe_comum;Nordeste ;Ceará ;Frecheirinha ;2304509;195;2;1;0;0;0;12;145;5;44;0
+2022;classe_comum;Nordeste ;Ceará ;General Sampaio ;2304608;46;0;3;0;3;0;5;33;3;8;1
+2022;classe_comum;Nordeste ;Ceará ;Graça ;2304657;181;3;14;5;0;0;17;121;7;32;0
+2022;classe_comum;Nordeste ;Ceará ;Granja ;2304707;454;4;12;6;7;0;50;292;16;119;1
+2022;classe_comum;Nordeste ;Ceará ;Granjeiro ;2304806;61;0;6;0;1;0;4;43;3;25;2
+2022;classe_comum;Nordeste ;Ceará ;Groaíras ;2304905;167;0;5;2;0;0;17;132;15;32;0
+2022;classe_comum;Nordeste ;Ceará ;Guaiúba ;2304954;210;0;11;1;2;0;13;123;4;72;0
+2022;classe_comum;Nordeste ;Ceará ;Guaraciaba do Norte ;2305001;318;2;14;2;5;0;26;177;7;107;1
+2022;classe_comum;Nordeste ;Ceará ;Guaramiranga ;2305100;99;0;2;1;0;0;5;81;2;14;0
+2022;classe_comum;Nordeste ;Ceará ;Hidrolândia ;2305209;68;0;2;0;2;0;9;49;5;13;0
+2022;classe_comum;Nordeste ;Ceará ;Horizonte ;2305233;814;2;21;4;10;0;44;521;23;252;1
+2022;classe_comum;Nordeste ;Ceará ;Ibaretama ;2305266;106;0;10;4;2;0;26;67;17;17;0
+2022;classe_comum;Nordeste ;Ceará ;Ibiapina ;2305308;197;0;7;1;4;0;17;125;13;62;0
+2022;classe_comum;Nordeste ;Ceará ;Ibicuitinga ;2305332;183;0;13;1;6;0;11;141;8;25;1
+2022;classe_comum;Nordeste ;Ceará ;Icapuí ;2305357;264;1;9;1;3;0;14;171;6;77;0
+2022;classe_comum;Nordeste ;Ceará ;Icó ;2305407;598;1;55;4;7;0;53;419;28;107;0
+2022;classe_comum;Nordeste ;Ceará ;Iguatu ;2305506;965;7;10;7;7;0;78;480;38;462;0
+2022;classe_comum;Nordeste ;Ceará ;Independência ;2305605;104;2;3;4;1;0;10;72;2;21;0
+2022;classe_comum;Nordeste ;Ceará ;Ipaporanga ;2305654;123;0;5;2;1;0;9;93;7;22;0
+2022;classe_comum;Nordeste ;Ceará ;Ipaumirim ;2305704;239;0;7;1;4;0;9;176;10;56;0
+2022;classe_comum;Nordeste ;Ceará ;Ipu ;2305803;410;1;9;6;1;0;22;312;15;82;1
+2022;classe_comum;Nordeste ;Ceará ;Ipueiras ;2305902;263;1;21;3;5;3;24;143;13;87;1
+2022;classe_comum;Nordeste ;Ceará ;Iracema ;2306009;185;0;2;0;1;0;12;127;3;47;0
+2022;classe_comum;Nordeste ;Ceará ;Irauçuba ;2306108;525;0;14;2;7;0;12;451;11;60;0
+2022;classe_comum;Nordeste ;Ceará ;Itaiçaba ;2306207;81;0;4;1;1;0;14;40;3;25;0
+2022;classe_comum;Nordeste ;Ceará ;Itaitinga ;2306256;658;0;17;3;11;0;35;416;26;240;2
+2022;classe_comum;Nordeste ;Ceará ;Itapajé ;2306306;530;0;21;6;5;0;49;337;28;167;3
+2022;classe_comum;Nordeste ;Ceará ;Itapipoca ;2306405;1273;4;98;10;32;0;141;778;73;308;12
+2022;classe_comum;Nordeste ;Ceará ;Itapiúna ;2306504;226;0;5;3;5;0;23;150;13;59;0
+2022;classe_comum;Nordeste ;Ceará ;Itarema ;2306553;310;2;14;8;4;0;20;192;7;87;0
+2022;classe_comum;Nordeste ;Ceará ;Itatira ;2306603;377;3;14;4;6;0;60;283;34;63;3
+2022;classe_comum;Nordeste ;Ceará ;Jaguaretama ;2306702;136;0;5;2;1;0;13;116;12;13;0
+2022;classe_comum;Nordeste ;Ceará ;Jaguaribara ;2306801;145;0;4;1;1;0;11;107;8;29;0
+2022;classe_comum;Nordeste ;Ceará ;Jaguaribe ;2306900;672;2;13;4;3;0;26;567;16;89;5
+2022;classe_comum;Nordeste ;Ceará ;Jaguaruana ;2307007;465;0;12;5;2;0;28;236;17;220;10
+2022;classe_comum;Nordeste ;Ceará ;Jardim ;2307106;262;0;9;4;4;0;19;169;9;69;0
+2022;classe_comum;Nordeste ;Ceará ;Jati ;2307205;58;0;1;0;0;0;6;36;3;18;0
+2022;classe_comum;Nordeste ;Ceará ;Jijoca de Jericoacoara ;2307254;278;0;4;0;9;0;22;112;4;141;0
+2022;classe_comum;Nordeste ;Ceará ;Juazeiro do Norte ;2307304;1967;5;67;28;26;2;106;929;57;977;11
+2022;classe_comum;Nordeste ;Ceará ;Jucás ;2307403;414;0;10;9;7;0;30;180;8;195;0
+2022;classe_comum;Nordeste ;Ceará ;Lavras da Mangabeira ;2307502;116;0;6;0;2;0;15;58;6;46;0
+2022;classe_comum;Nordeste ;Ceará ;Limoeiro do Norte ;2307601;751;3;46;8;13;1;31;447;24;235;18
+2022;classe_comum;Nordeste ;Ceará ;Madalena ;2307635;180;2;20;2;6;0;21;88;14;76;2
+2022;classe_comum;Nordeste ;Ceará ;Maracanaú ;2307650;2188;6;43;20;52;2;105;1213;78;933;8
+2022;classe_comum;Nordeste ;Ceará ;Maranguape ;2307700;829;5;23;11;22;0;63;374;43;405;2
+2022;classe_comum;Nordeste ;Ceará ;Marco ;2307809;211;1;5;2;5;0;27;128;16;74;0
+2022;classe_comum;Nordeste ;Ceará ;Martinópole ;2307908;109;0;1;2;0;0;4;77;2;29;0
+2022;classe_comum;Nordeste ;Ceará ;Massapê ;2308005;380;1;51;3;6;0;37;202;16;110;8
+2022;classe_comum;Nordeste ;Ceará ;Mauriti ;2308104;447;3;22;10;7;0;43;299;30;134;4
+2022;classe_comum;Nordeste ;Ceará ;Meruoca ;2308203;164;0;6;1;0;0;7;122;5;39;0
+2022;classe_comum;Nordeste ;Ceará ;Milagres ;2308302;271;1;8;7;4;0;29;183;20;89;0
+2022;classe_comum;Nordeste ;Ceará ;Milhã ;2308351;61;0;3;0;1;0;14;20;4;28;1
+2022;classe_comum;Nordeste ;Ceará ;Miraíma ;2308377;67;0;6;0;3;0;9;36;4;21;0
+2022;classe_comum;Nordeste ;Ceará ;Missão Velha ;2308401;433;2;14;4;1;0;32;333;13;74;1
+2022;classe_comum;Nordeste ;Ceará ;Mombaça ;2308500;191;0;8;0;4;0;15;106;9;74;0
+2022;classe_comum;Nordeste ;Ceará ;Monsenhor Tabosa ;2308609;170;0;11;12;2;0;12;91;4;64;0
+2022;classe_comum;Nordeste ;Ceará ;Morada Nova ;2308708;938;1;16;7;8;0;41;789;26;103;15
+2022;classe_comum;Nordeste ;Ceará ;Moraújo ;2308807;117;0;3;2;1;0;5;85;4;27;0
+2022;classe_comum;Nordeste ;Ceará ;Morrinhos ;2308906;176;0;3;3;3;0;16;120;1;34;0
+2022;classe_comum;Nordeste ;Ceará ;Mucambo ;2309003;111;1;6;1;2;0;14;46;4;55;2
+2022;classe_comum;Nordeste ;Ceará ;Mulungu ;2309102;78;0;3;2;1;0;10;41;2;24;0
+2022;classe_comum;Nordeste ;Ceará ;Nova Olinda ;2309201;116;0;4;0;1;0;3;79;1;34;0
+2022;classe_comum;Nordeste ;Ceará ;Nova Russas ;2309300;314;0;15;8;4;0;19;186;6;89;7
+2022;classe_comum;Nordeste ;Ceará ;Novo Oriente ;2309409;240;0;11;5;7;0;23;182;18;51;0
+2022;classe_comum;Nordeste ;Ceará ;Ocara ;2309458;308;4;24;0;5;0;28;179;16;108;1
+2022;classe_comum;Nordeste ;Ceará ;Orós ;2309508;197;0;7;0;2;0;4;115;5;93;0
+2022;classe_comum;Nordeste ;Ceará ;Pacajus ;2309607;1040;2;19;3;7;0;48;751;23;248;3
+2022;classe_comum;Nordeste ;Ceará ;Pacatuba ;2309706;636;2;21;2;8;0;52;296;23;316;4
+2022;classe_comum;Nordeste ;Ceará ;Pacoti ;2309805;171;0;8;4;4;0;16;116;8;38;1
+2022;classe_comum;Nordeste ;Ceará ;Pacujá ;2309904;102;0;5;0;5;0;7;85;10;15;0
+2022;classe_comum;Nordeste ;Ceará ;Palhano ;2310001;234;0;6;0;2;0;11;183;8;45;0
+2022;classe_comum;Nordeste ;Ceará ;Palmácia ;2310100;247;0;5;2;2;0;8;187;4;51;1
+2022;classe_comum;Nordeste ;Ceará ;Paracuru ;2310209;269;0;7;2;3;0;9;160;3;99;0
+2022;classe_comum;Nordeste ;Ceará ;Paraipaba ;2310258;313;2;26;1;3;0;26;168;19;127;1
+2022;classe_comum;Nordeste ;Ceará ;Parambu ;2310308;252;0;19;6;3;0;18;183;15;55;0
+2022;classe_comum;Nordeste ;Ceará ;Paramoti ;2310407;101;0;0;2;2;0;13;60;6;31;0
+2022;classe_comum;Nordeste ;Ceará ;Pedra Branca ;2310506;204;0;8;2;3;0;22;134;19;59;0
+2022;classe_comum;Nordeste ;Ceará ;Penaforte ;2310605;35;0;2;0;1;0;4;28;1;1;0
+2022;classe_comum;Nordeste ;Ceará ;Pentecoste ;2310704;341;0;6;5;4;0;22;241;12;86;0
+2022;classe_comum;Nordeste ;Ceará ;Pereiro ;2310803;245;0;6;1;1;0;10;211;3;21;0
+2022;classe_comum;Nordeste ;Ceará ;Pindoretama ;2310852;233;1;1;1;2;0;18;140;13;97;0
+2022;classe_comum;Nordeste ;Ceará ;Piquet Carneiro ;2310902;182;1;6;1;5;0;12;132;7;43;0
+2022;classe_comum;Nordeste ;Ceará ;Pires Ferreira ;2310951;53;0;1;0;1;0;2;46;1;6;0
+2022;classe_comum;Nordeste ;Ceará ;Poranga ;2311009;98;2;9;2;1;0;8;46;2;36;1
+2022;classe_comum;Nordeste ;Ceará ;Porteiras ;2311108;330;0;2;4;4;0;16;301;12;21;0
+2022;classe_comum;Nordeste ;Ceará ;Potengi ;2311207;28;0;0;1;0;0;1;13;0;11;2
+2022;classe_comum;Nordeste ;Ceará ;Potiretama ;2311231;74;0;1;1;1;0;4;49;1;20;0
+2022;classe_comum;Nordeste ;Ceará ;Quiterianópolis ;2311264;144;0;14;4;6;0;26;82;10;24;0
+2022;classe_comum;Nordeste ;Ceará ;Quixadá ;2311306;1121;6;14;6;7;0;44;773;11;325;2
+2022;classe_comum;Nordeste ;Ceará ;Quixelô ;2311355;145;2;14;1;3;0;13;78;8;43;0
+2022;classe_comum;Nordeste ;Ceará ;Quixeramobim ;2311405;644;4;23;7;14;0;59;342;36;250;1
+2022;classe_comum;Nordeste ;Ceará ;Quixeré ;2311504;167;1;7;1;4;0;19;85;11;67;1
+2022;classe_comum;Nordeste ;Ceará ;Redenção ;2311603;238;0;12;0;7;0;19;120;6;95;0
+2022;classe_comum;Nordeste ;Ceará ;Reriutaba ;2311702;203;0;5;2;0;0;16;142;13;66;1
+2022;classe_comum;Nordeste ;Ceará ;Russas ;2311801;538;6;12;2;6;0;47;213;30;293;0
+2022;classe_comum;Nordeste ;Ceará ;Saboeiro ;2311900;86;0;3;3;4;1;4;54;2;20;0
+2022;classe_comum;Nordeste ;Ceará ;Salitre ;2311959;115;1;18;1;3;0;18;62;7;32;0
+2022;classe_comum;Nordeste ;Ceará ;Santa Quitéria ;2312205;610;5;15;3;11;1;51;424;35;175;5
+2022;classe_comum;Nordeste ;Ceará ;Santana do Acaraú ;2312007;220;0;3;4;5;0;12;162;7;44;0
+2022;classe_comum;Nordeste ;Ceará ;Santana do Cariri ;2312106;64;0;5;0;1;0;11;28;3;22;2
+2022;classe_comum;Nordeste ;Ceará ;São Benedito ;2312304;365;3;23;4;7;0;14;216;4;106;7
+2022;classe_comum;Nordeste ;Ceará ;São Gonçalo do Amarante ;2312403;546;0;20;1;10;0;49;285;21;232;0
+2022;classe_comum;Nordeste ;Ceará ;São João do Jaguaribe ;2312502;67;0;0;0;0;0;8;53;3;12;0
+2022;classe_comum;Nordeste ;Ceará ;São Luís do Curu ;2312601;57;0;3;0;2;0;1;42;3;16;1
+2022;classe_comum;Nordeste ;Ceará ;Senador Pompeu ;2312700;166;1;21;1;1;0;23;89;5;39;2
+2022;classe_comum;Nordeste ;Ceará ;Senador Sá ;2312809;109;1;12;0;1;0;5;81;7;26;0
+2022;classe_comum;Nordeste ;Ceará ;Sobral ;2312908;2421;9;54;18;30;2;127;1399;75;929;1
+2022;classe_comum;Nordeste ;Ceará ;Solonópole ;2313005;142;1;5;0;2;0;13;55;6;75;0
+2022;classe_comum;Nordeste ;Ceará ;Tabuleiro do Norte ;2313104;371;0;12;0;2;0;25;230;12;125;0
+2022;classe_comum;Nordeste ;Ceará ;Tamboril ;2313203;158;4;6;3;2;0;13;97;7;45;0
+2022;classe_comum;Nordeste ;Ceará ;Tarrafas ;2313252;41;0;2;0;0;0;4;23;2;14;0
+2022;classe_comum;Nordeste ;Ceará ;Tauá ;2313302;485;2;39;5;10;0;52;222;17;183;1
+2022;classe_comum;Nordeste ;Ceará ;Tejuçuoca ;2313351;257;0;49;4;6;0;14;144;6;53;0
+2022;classe_comum;Nordeste ;Ceará ;Tianguá ;2313401;809;4;25;6;14;0;52;395;34;402;7
+2022;classe_comum;Nordeste ;Ceará ;Trairi ;2313500;493;4;16;3;4;0;41;298;17;157;0
+2022;classe_comum;Nordeste ;Ceará ;Tururu ;2313559;127;0;13;0;6;0;12;79;6;25;0
+2022;classe_comum;Nordeste ;Ceará ;Ubajara ;2313609;439;1;27;2;7;0;21;337;22;69;1
+2022;classe_comum;Nordeste ;Ceará ;Umari ;2313708;41;2;1;0;0;0;5;19;4;19;0
+2022;classe_comum;Nordeste ;Ceará ;Umirim ;2313757;110;0;16;3;1;0;13;53;8;39;1
+2022;classe_comum;Nordeste ;Ceará ;Uruburetama ;2313807;236;0;5;1;1;0;19;171;16;58;2
+2022;classe_comum;Nordeste ;Ceará ;Uruoca ;2313906;111;0;10;0;4;0;13;61;7;44;0
+2022;classe_comum;Nordeste ;Ceará ;Varjota ;2313955;145;1;5;0;5;0;24;86;17;45;0
+2022;classe_comum;Nordeste ;Ceará ;Várzea Alegre ;2314003;469;0;14;3;4;0;18;246;12;209;1
+2022;classe_comum;Nordeste ;Ceará ;Viçosa do Ceará ;2314102;575;1;23;10;13;1;34;418;21;100;2
+2022;classe_exclusiva;Nordeste ;Ceará ;Abaiara ;2300101;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Acarape ;2300150;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Acaraú ;2300200;12;0;1;0;0;0;1;12;2;1;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Acopiara ;2300309;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Aiuaba ;2300408;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Alcântaras ;2300507;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Altaneira ;2300606;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Alto Santo ;2300705;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Amontada ;2300754;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Antonina do Norte ;2300804;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Apuiarés ;2300903;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Aquiraz ;2301000;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Aracati ;2301109;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Aracoiaba ;2301208;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Ararendá ;2301257;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Araripe ;2301307;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Aratuba ;2301406;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Arneiroz ;2301505;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Assaré ;2301604;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Aurora ;2301703;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Baixio ;2301802;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Banabuiú ;2301851;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Barbalha ;2301901;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Barreira ;2301950;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Barro ;2302008;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Barroquinha ;2302057;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Baturité ;2302107;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Beberibe ;2302206;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Bela Cruz ;2302305;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Boa Viagem ;2302404;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Brejo Santo ;2302503;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Camocim ;2302602;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Campos Sales ;2302701;52;0;5;0;1;0;11;48;11;3;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Canindé ;2302800;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Capistrano ;2302909;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Caridade ;2303006;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Cariré ;2303105;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Caririaçu ;2303204;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Cariús ;2303303;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Carnaubal ;2303402;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Cascavel ;2303501;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Catarina ;2303600;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Catunda ;2303659;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Caucaia ;2303709;92;0;1;1;0;0;10;57;7;37;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Cedro ;2303808;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Chaval ;2303907;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Choró ;2303931;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Chorozinho ;2303956;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Coreaú ;2304004;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Crateús ;2304103;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Crato ;2304202;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Croatá ;2304236;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Cruz ;2304251;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Deputado Irapuan Pinheiro ;2304269;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Ereré ;2304277;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Eusébio ;2304285;125;0;6;7;8;0;7;89;5;20;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Farias Brito ;2304301;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Forquilha ;2304350;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Fortaleza ;2304400;483;39;84;166;58;2;5;141;29;18;8
+2022;classe_exclusiva;Nordeste ;Ceará ;Fortim ;2304459;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Frecheirinha ;2304509;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;General Sampaio ;2304608;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Graça ;2304657;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Granja ;2304707;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Granjeiro ;2304806;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Groaíras ;2304905;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Guaiúba ;2304954;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Guaraciaba do Norte ;2305001;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Guaramiranga ;2305100;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Hidrolândia ;2305209;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Horizonte ;2305233;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Ibaretama ;2305266;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Ibiapina ;2305308;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Ibicuitinga ;2305332;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Icapuí ;2305357;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Icó ;2305407;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Iguatu ;2305506;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Independência ;2305605;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Ipaporanga ;2305654;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Ipaumirim ;2305704;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Ipu ;2305803;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Ipueiras ;2305902;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Iracema ;2306009;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Irauçuba ;2306108;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Itaiçaba ;2306207;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Itaitinga ;2306256;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Itapajé ;2306306;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Itapipoca ;2306405;52;0;3;0;0;0;11;41;8;9;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Itapiúna ;2306504;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Itarema ;2306553;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Itatira ;2306603;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Jaguaretama ;2306702;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Jaguaribara ;2306801;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Jaguaribe ;2306900;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Jaguaruana ;2307007;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Jardim ;2307106;8;0;0;0;1;0;0;8;1;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Jati ;2307205;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Jijoca de Jericoacoara ;2307254;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Juazeiro do Norte ;2307304;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Jucás ;2307403;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Lavras da Mangabeira ;2307502;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Limoeiro do Norte ;2307601;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Madalena ;2307635;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Maracanaú ;2307650;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Maranguape ;2307700;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Marco ;2307809;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Martinópole ;2307908;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Massapê ;2308005;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Mauriti ;2308104;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Meruoca ;2308203;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Milagres ;2308302;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Milhã ;2308351;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Miraíma ;2308377;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Missão Velha ;2308401;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Mombaça ;2308500;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Monsenhor Tabosa ;2308609;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Morada Nova ;2308708;20;1;2;0;0;0;0;18;3;2;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Moraújo ;2308807;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Morrinhos ;2308906;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Mucambo ;2309003;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Mulungu ;2309102;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Nova Olinda ;2309201;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Nova Russas ;2309300;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Novo Oriente ;2309409;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Ocara ;2309458;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Orós ;2309508;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Pacajus ;2309607;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Pacatuba ;2309706;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Pacoti ;2309805;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Pacujá ;2309904;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Palhano ;2310001;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Palmácia ;2310100;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Paracuru ;2310209;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Paraipaba ;2310258;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Parambu ;2310308;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Paramoti ;2310407;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Pedra Branca ;2310506;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Penaforte ;2310605;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Pentecoste ;2310704;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Pereiro ;2310803;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Pindoretama ;2310852;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Piquet Carneiro ;2310902;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Pires Ferreira ;2310951;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Poranga ;2311009;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Porteiras ;2311108;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Potengi ;2311207;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Potiretama ;2311231;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Quiterianópolis ;2311264;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Quixadá ;2311306;1;0;0;0;0;0;0;0;0;1;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Quixelô ;2311355;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Quixeramobim ;2311405;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Quixeré ;2311504;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Redenção ;2311603;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Reriutaba ;2311702;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Russas ;2311801;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Saboeiro ;2311900;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Salitre ;2311959;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Santa Quitéria ;2312205;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Santana do Acaraú ;2312007;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Santana do Cariri ;2312106;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;São Benedito ;2312304;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;São Gonçalo do Amarante ;2312403;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;São João do Jaguaribe ;2312502;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;São Luís do Curu ;2312601;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Senador Pompeu ;2312700;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Senador Sá ;2312809;24;0;1;0;1;0;2;4;1;19;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Sobral ;2312908;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Solonópole ;2313005;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Tabuleiro do Norte ;2313104;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Tamboril ;2313203;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Tarrafas ;2313252;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Tauá ;2313302;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Tejuçuoca ;2313351;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Tianguá ;2313401;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Trairi ;2313500;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Tururu ;2313559;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Ubajara ;2313609;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Umari ;2313708;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Umirim ;2313757;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Uruburetama ;2313807;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Uruoca ;2313906;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Varjota ;2313955;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Várzea Alegre ;2314003;0;0;0;0;0;0;0;0;0;0;0
+2022;classe_exclusiva;Nordeste ;Ceará ;Viçosa do Ceará ;2314102;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_comum;Nordeste ;Ceará ;Abaiara ;2300101;70;0;5;0;0;0;4;35;2;27;2
+2023;classe_comum;Nordeste ;Ceará ;Acarape ;2300150;180;0;13;0;2;0;8;102;5;80;0
+2023;classe_comum;Nordeste ;Ceará ;Acaraú ;2300200;766;4;21;6;9;0;31;447;16;291;2
+2023;classe_comum;Nordeste ;Ceará ;Acopiara ;2300309;615;6;32;7;8;0;27;310;17;267;0
+2023;classe_comum;Nordeste ;Ceará ;Aiuaba ;2300408;95;0;3;0;1;0;16;47;3;33;0
+2023;classe_comum;Nordeste ;Ceará ;Alcântaras ;2300507;126;1;5;1;0;0;5;96;7;28;0
+2023;classe_comum;Nordeste ;Ceará ;Altaneira ;2300606;118;0;8;1;0;0;8;69;2;38;0
+2023;classe_comum;Nordeste ;Ceará ;Alto Santo ;2300705;160;1;10;2;0;0;15;86;8;65;0
+2023;classe_comum;Nordeste ;Ceará ;Amontada ;2300754;271;3;7;1;10;1;34;128;25;124;0
+2023;classe_comum;Nordeste ;Ceará ;Antonina do Norte ;2300804;84;0;1;1;0;0;7;41;2;38;0
+2023;classe_comum;Nordeste ;Ceará ;Apuiarés ;2300903;98;1;4;0;3;0;6;38;4;52;1
+2023;classe_comum;Nordeste ;Ceará ;Aquiraz ;2301000;855;0;26;7;11;0;62;371;37;458;1
+2023;classe_comum;Nordeste ;Ceará ;Aracati ;2301109;1100;2;29;16;20;0;63;616;42;454;5
+2023;classe_comum;Nordeste ;Ceará ;Aracoiaba ;2301208;380;0;34;4;4;0;29;160;21;198;0
+2023;classe_comum;Nordeste ;Ceará ;Ararendá ;2301257;147;0;5;1;1;0;15;67;11;54;24
+2023;classe_comum;Nordeste ;Ceará ;Araripe ;2301307;261;1;10;8;6;0;18;163;19;90;0
+2023;classe_comum;Nordeste ;Ceará ;Aratuba ;2301406;186;0;5;0;1;0;18;87;7;96;0
+2023;classe_comum;Nordeste ;Ceará ;Arneiroz ;2301505;75;1;16;1;0;0;16;41;10;14;0
+2023;classe_comum;Nordeste ;Ceará ;Assaré ;2301604;196;0;9;1;3;0;8;131;6;62;0
+2023;classe_comum;Nordeste ;Ceará ;Aurora ;2301703;212;0;4;3;4;0;16;79;8;136;2
+2023;classe_comum;Nordeste ;Ceará ;Baixio ;2301802;44;0;2;0;1;0;2;30;0;14;0
+2023;classe_comum;Nordeste ;Ceará ;Banabuiú ;2301851;183;0;5;0;3;0;11;107;4;72;0
+2023;classe_comum;Nordeste ;Ceará ;Barbalha ;2301901;965;1;17;6;18;0;33;644;16;277;14
+2023;classe_comum;Nordeste ;Ceará ;Barreira ;2301950;504;0;22;3;5;0;15;347;14;141;0
+2023;classe_comum;Nordeste ;Ceará ;Barro ;2302008;124;1;8;1;4;0;11;46;4;66;0
+2023;classe_comum;Nordeste ;Ceará ;Barroquinha ;2302057;274;0;7;2;8;0;6;170;6;94;1
+2023;classe_comum;Nordeste ;Ceará ;Baturité ;2302107;421;1;11;2;7;0;39;255;14;161;1
+2023;classe_comum;Nordeste ;Ceará ;Beberibe ;2302206;500;3;17;3;7;1;45;264;30;239;9
+2023;classe_comum;Nordeste ;Ceará ;Bela Cruz ;2302305;298;2;17;0;0;0;22;192;17;91;2
+2023;classe_comum;Nordeste ;Ceará ;Boa Viagem ;2302404;994;1;11;4;6;0;43;705;14;292;0
+2023;classe_comum;Nordeste ;Ceará ;Brejo Santo ;2302503;654;0;30;9;19;0;34;463;36;172;1
+2023;classe_comum;Nordeste ;Ceará ;Camocim ;2302602;733;2;12;7;10;0;48;305;15;408;0
+2023;classe_comum;Nordeste ;Ceará ;Campos Sales ;2302701;184;0;7;1;3;0;16;121;15;59;0
+2023;classe_comum;Nordeste ;Ceará ;Canindé ;2302800;1050;4;32;12;19;1;89;365;37;602;2
+2023;classe_comum;Nordeste ;Ceará ;Capistrano ;2302909;194;2;3;0;2;0;28;94;12;84;0
+2023;classe_comum;Nordeste ;Ceará ;Caridade ;2303006;211;0;10;4;2;0;17;114;8;97;0
+2023;classe_comum;Nordeste ;Ceará ;Cariré ;2303105;151;0;8;3;1;0;10;101;9;45;0
+2023;classe_comum;Nordeste ;Ceará ;Caririaçu ;2303204;285;1;8;3;6;0;25;169;12;107;1
+2023;classe_comum;Nordeste ;Ceará ;Cariús ;2303303;154;1;8;0;1;0;8;66;5;81;0
+2023;classe_comum;Nordeste ;Ceará ;Carnaubal ;2303402;222;0;10;2;3;0;11;132;8;79;0
+2023;classe_comum;Nordeste ;Ceará ;Cascavel ;2303501;878;3;15;2;14;0;27;318;13;535;0
+2023;classe_comum;Nordeste ;Ceará ;Catarina ;2303600;75;0;1;2;1;0;6;32;4;44;2
+2023;classe_comum;Nordeste ;Ceará ;Catunda ;2303659;167;6;1;6;1;0;13;120;3;28;0
+2023;classe_comum;Nordeste ;Ceará ;Caucaia ;2303709;3515;2;66;29;36;1;230;1231;107;2187;21
+2023;classe_comum;Nordeste ;Ceará ;Cedro ;2303808;319;0;10;1;1;0;14;221;11;91;0
+2023;classe_comum;Nordeste ;Ceará ;Chaval ;2303907;176;0;4;0;1;0;5;97;5;106;1
+2023;classe_comum;Nordeste ;Ceará ;Choró ;2303931;173;0;8;5;3;0;12;72;6;91;3
+2023;classe_comum;Nordeste ;Ceará ;Chorozinho ;2303956;255;0;12;1;4;0;9;132;4;105;1
+2023;classe_comum;Nordeste ;Ceará ;Coreaú ;2304004;368;0;3;4;7;0;17;250;13;110;0
+2023;classe_comum;Nordeste ;Ceará ;Crateús ;2304103;954;4;33;18;11;0;41;603;38;339;1
+2023;classe_comum;Nordeste ;Ceará ;Crato ;2304202;2022;6;43;13;23;2;80;1214;45;778;4
+2023;classe_comum;Nordeste ;Ceará ;Croatá ;2304236;173;0;12;3;3;0;18;88;10;67;0
+2023;classe_comum;Nordeste ;Ceará ;Cruz ;2304251;235;2;8;5;4;0;22;61;7;148;1
+2023;classe_comum;Nordeste ;Ceará ;Deputado Irapuan Pinheiro ;2304269;66;0;2;1;2;0;6;33;3;28;0
+2023;classe_comum;Nordeste ;Ceará ;Ereré ;2304277;62;0;0;0;0;0;2;55;2;7;0
+2023;classe_comum;Nordeste ;Ceará ;Eusébio ;2304285;856;2;19;3;10;0;39;348;14;464;17
+2023;classe_comum;Nordeste ;Ceará ;Farias Brito ;2304301;292;0;13;2;3;0;23;192;8;75;0
+2023;classe_comum;Nordeste ;Ceará ;Forquilha ;2304350;399;1;5;2;3;0;6;260;6;144;0
+2023;classe_comum;Nordeste ;Ceará ;Fortaleza ;2304400;20854;36;329;133;250;3;1077;8735;202;11010;145
+2023;classe_comum;Nordeste ;Ceará ;Fortim ;2304459;164;0;6;1;3;0;21;104;14;47;0
+2023;classe_comum;Nordeste ;Ceará ;Frecheirinha ;2304509;232;2;2;0;0;3;11;155;5;76;0
+2023;classe_comum;Nordeste ;Ceará ;General Sampaio ;2304608;68;0;5;0;3;0;7;30;5;35;0
+2023;classe_comum;Nordeste ;Ceará ;Graça ;2304657;191;2;9;2;0;0;13;121;6;53;7
+2023;classe_comum;Nordeste ;Ceará ;Granja ;2304707;545;3;15;7;8;0;45;291;15;220;1
+2023;classe_comum;Nordeste ;Ceará ;Granjeiro ;2304806;68;0;4;0;1;0;2;48;2;38;3
+2023;classe_comum;Nordeste ;Ceará ;Groaíras ;2304905;202;0;5;2;0;0;12;144;12;56;0
+2023;classe_comum;Nordeste ;Ceará ;Guaiúba ;2304954;276;0;8;1;2;0;17;127;8;151;0
+2023;classe_comum;Nordeste ;Ceará ;Guaraciaba do Norte ;2305001;394;4;14;2;7;0;30;191;13;170;1
+2023;classe_comum;Nordeste ;Ceará ;Guaramiranga ;2305100;104;0;3;0;1;0;4;63;1;39;0
+2023;classe_comum;Nordeste ;Ceará ;Hidrolândia ;2305209;76;0;2;0;4;0;11;50;6;17;0
+2023;classe_comum;Nordeste ;Ceará ;Horizonte ;2305233;965;2;26;3;8;0;43;550;25;381;1
+2023;classe_comum;Nordeste ;Ceará ;Ibaretama ;2305266;119;0;9;6;1;0;26;72;20;29;0
+2023;classe_comum;Nordeste ;Ceará ;Ibiapina ;2305308;213;1;8;0;4;0;20;126;15;81;2
+2023;classe_comum;Nordeste ;Ceará ;Ibicuitinga ;2305332;217;1;13;1;3;0;12;135;6;67;0
+2023;classe_comum;Nordeste ;Ceará ;Icapuí ;2305357;269;2;9;1;4;0;15;153;6;95;0
+2023;classe_comum;Nordeste ;Ceará ;Icó ;2305407;732;1;29;5;11;0;57;491;36;212;3
+2023;classe_comum;Nordeste ;Ceará ;Iguatu ;2305506;1236;4;9;9;5;0;69;531;36;706;0
+2023;classe_comum;Nordeste ;Ceará ;Independência ;2305605;127;1;3;5;1;0;11;79;1;35;0
+2023;classe_comum;Nordeste ;Ceará ;Ipaporanga ;2305654;135;0;6;1;2;0;7;75;7;56;0
+2023;classe_comum;Nordeste ;Ceará ;Ipaumirim ;2305704;240;0;6;0;5;0;8;162;9;77;0
+2023;classe_comum;Nordeste ;Ceará ;Ipu ;2305803;483;1;13;7;2;0;23;339;20;133;2
+2023;classe_comum;Nordeste ;Ceará ;Ipueiras ;2305902;346;2;23;4;7;1;31;166;14;147;1
+2023;classe_comum;Nordeste ;Ceará ;Iracema ;2306009;198;0;2;0;1;0;10;119;3;75;0
+2023;classe_comum;Nordeste ;Ceará ;Irauçuba ;2306108;572;0;16;2;4;0;15;460;13;114;0
+2023;classe_comum;Nordeste ;Ceará ;Itaiçaba ;2306207;78;0;4;1;1;0;13;33;4;32;0
+2023;classe_comum;Nordeste ;Ceará ;Itaitinga ;2306256;806;0;9;3;7;0;36;398;21;417;6
+2023;classe_comum;Nordeste ;Ceará ;Itapajé ;2306306;716;0;21;7;3;1;49;400;24;287;3
+2023;classe_comum;Nordeste ;Ceará ;Itapipoca ;2306405;1566;4;95;9;27;1;138;818;66;585;9
+2023;classe_comum;Nordeste ;Ceará ;Itapiúna ;2306504;277;0;5;1;3;0;26;170;14;94;0
+2023;classe_comum;Nordeste ;Ceará ;Itarema ;2306553;334;1;17;5;4;0;25;179;10;130;1
+2023;classe_comum;Nordeste ;Ceará ;Itatira ;2306603;514;5;18;3;4;0;49;370;29;121;3
+2023;classe_comum;Nordeste ;Ceará ;Jaguaretama ;2306702;155;0;5;1;1;0;13;117;9;32;0
+2023;classe_comum;Nordeste ;Ceará ;Jaguaribara ;2306801;176;0;5;0;2;0;11;119;6;46;0
+2023;classe_comum;Nordeste ;Ceará ;Jaguaribe ;2306900;746;2;12;4;2;0;26;613;14;128;1
+2023;classe_comum;Nordeste ;Ceará ;Jaguaruana ;2307007;714;1;11;5;5;0;30;349;18;402;8
+2023;classe_comum;Nordeste ;Ceará ;Jardim ;2307106;285;0;11;3;4;0;19;154;12;110;2
+2023;classe_comum;Nordeste ;Ceará ;Jati ;2307205;79;0;1;0;1;0;11;40;4;31;0
+2023;classe_comum;Nordeste ;Ceará ;Jijoca de Jericoacoara ;2307254;323;1;3;1;7;0;15;107;3;199;0
+2023;classe_comum;Nordeste ;Ceará ;Juazeiro do Norte ;2307304;2468;7;61;29;28;2;114;998;59;1421;27
+2023;classe_comum;Nordeste ;Ceará ;Jucás ;2307403;508;1;9;7;7;0;30;162;12;323;0
+2023;classe_comum;Nordeste ;Ceará ;Lavras da Mangabeira ;2307502;168;0;5;0;3;0;17;75;8;86;0
+2023;classe_comum;Nordeste ;Ceará ;Limoeiro do Norte ;2307601;840;3;31;9;8;1;31;477;24;338;4
+2023;classe_comum;Nordeste ;Ceará ;Madalena ;2307635;230;2;22;2;6;0;17;109;19;117;1
+2023;classe_comum;Nordeste ;Ceará ;Maracanaú ;2307650;3031;6;52;23;46;2;123;1400;86;1602;46
+2023;classe_comum;Nordeste ;Ceará ;Maranguape ;2307700;1084;4;19;6;16;0;56;374;36;696;3
+2023;classe_comum;Nordeste ;Ceará ;Marco ;2307809;253;1;6;2;5;0;28;132;18;108;0
+2023;classe_comum;Nordeste ;Ceará ;Martinópole ;2307908;152;0;1;1;0;0;8;96;1;55;1
+2023;classe_comum;Nordeste ;Ceará ;Massapê ;2308005;406;0;37;2;4;0;53;194;25;162;3
+2023;classe_comum;Nordeste ;Ceará ;Mauriti ;2308104;605;4;22;8;10;0;51;342;32;254;5
+2023;classe_comum;Nordeste ;Ceará ;Meruoca ;2308203;168;0;5;1;0;0;8;114;6;54;0
+2023;classe_comum;Nordeste ;Ceará ;Milagres ;2308302;300;0;15;8;2;0;29;193;22;111;0
+2023;classe_comum;Nordeste ;Ceará ;Milhã ;2308351;80;0;1;0;1;0;14;25;5;47;1
+2023;classe_comum;Nordeste ;Ceará ;Miraíma ;2308377;89;0;4;0;3;0;10;40;5;40;0
+2023;classe_comum;Nordeste ;Ceará ;Missão Velha ;2308401;453;1;13;2;1;0;41;317;17;112;1
+2023;classe_comum;Nordeste ;Ceará ;Mombaça ;2308500;283;0;6;0;3;0;12;120;5;166;0
+2023;classe_comum;Nordeste ;Ceará ;Monsenhor Tabosa ;2308609;178;0;10;6;2;0;12;79;6;95;0
+2023;classe_comum;Nordeste ;Ceará ;Morada Nova ;2308708;947;2;16;7;8;0;38;693;20;222;15
+2023;classe_comum;Nordeste ;Ceará ;Moraújo ;2308807;127;0;3;2;0;0;6;81;5;42;0
+2023;classe_comum;Nordeste ;Ceará ;Morrinhos ;2308906;164;0;2;3;3;0;18;72;2;70;1
+2023;classe_comum;Nordeste ;Ceará ;Mucambo ;2309003;134;1;4;1;1;0;11;44;3;86;1
+2023;classe_comum;Nordeste ;Ceará ;Mulungu ;2309102;138;0;3;3;0;0;8;60;2;75;1
+2023;classe_comum;Nordeste ;Ceará ;Nova Olinda ;2309201;197;0;9;0;1;0;7;132;3;59;0
+2023;classe_comum;Nordeste ;Ceará ;Nova Russas ;2309300;343;0;14;9;3;0;19;170;7;138;6
+2023;classe_comum;Nordeste ;Ceará ;Novo Oriente ;2309409;265;0;9;5;4;0;30;156;20;99;6
+2023;classe_comum;Nordeste ;Ceará ;Ocara ;2309458;359;2;24;0;8;0;25;174;17;163;1
+2023;classe_comum;Nordeste ;Ceará ;Orós ;2309508;259;0;7;0;2;0;5;128;3;140;0
+2023;classe_comum;Nordeste ;Ceará ;Pacajus ;2309607;1191;4;17;3;7;0;51;788;22;380;1
+2023;classe_comum;Nordeste ;Ceará ;Pacatuba ;2309706;733;2;11;5;10;0;50;289;23;444;3
+2023;classe_comum;Nordeste ;Ceará ;Pacoti ;2309805;208;0;5;2;3;0;15;137;6;61;0
+2023;classe_comum;Nordeste ;Ceará ;Pacujá ;2309904;115;0;5;0;4;0;9;78;10;32;0
+2023;classe_comum;Nordeste ;Ceará ;Palhano ;2310001;195;0;4;0;2;0;8;128;5;63;0
+2023;classe_comum;Nordeste ;Ceará ;Palmácia ;2310100;259;0;7;1;3;0;6;179;1;71;1
+2023;classe_comum;Nordeste ;Ceará ;Paracuru ;2310209;388;0;7;3;4;0;9;204;2;181;0
+2023;classe_comum;Nordeste ;Ceará ;Paraipaba ;2310258;403;3;8;2;3;0;21;209;13;201;2
+2023;classe_comum;Nordeste ;Ceará ;Parambu ;2310308;299;0;21;4;4;0;22;178;14;107;0
+2023;classe_comum;Nordeste ;Ceará ;Paramoti ;2310407;130;0;3;1;4;0;15;78;12;50;0
+2023;classe_comum;Nordeste ;Ceará ;Pedra Branca ;2310506;207;0;7;2;3;0;22;113;15;82;0
+2023;classe_comum;Nordeste ;Ceará ;Penaforte ;2310605;49;0;2;0;1;0;7;31;1;10;0
+2023;classe_comum;Nordeste ;Ceará ;Pentecoste ;2310704;464;1;6;4;3;0;27;251;17;204;0
+2023;classe_comum;Nordeste ;Ceará ;Pereiro ;2310803;312;1;9;3;2;0;15;246;7;45;0
+2023;classe_comum;Nordeste ;Ceará ;Pindoretama ;2310852;264;1;4;1;1;0;19;93;8;164;0
+2023;classe_comum;Nordeste ;Ceará ;Piquet Carneiro ;2310902;194;0;4;1;5;0;11;124;8;66;1
+2023;classe_comum;Nordeste ;Ceará ;Pires Ferreira ;2310951;55;0;1;0;0;0;2;42;1;15;0
+2023;classe_comum;Nordeste ;Ceará ;Poranga ;2311009;130;2;21;1;1;0;10;51;3;53;0
+2023;classe_comum;Nordeste ;Ceará ;Porteiras ;2311108;376;0;1;4;5;0;14;332;12;60;0
+2023;classe_comum;Nordeste ;Ceará ;Potengi ;2311207;33;0;0;3;0;0;1;12;0;17;0
+2023;classe_comum;Nordeste ;Ceará ;Potiretama ;2311231;114;0;2;1;1;0;4;81;5;31;0
+2023;classe_comum;Nordeste ;Ceará ;Quiterianópolis ;2311264;173;0;17;3;5;0;28;90;9;46;0
+2023;classe_comum;Nordeste ;Ceará ;Quixadá ;2311306;1438;5;20;8;7;0;47;929;16;497;4
+2023;classe_comum;Nordeste ;Ceará ;Quixelô ;2311355;190;2;10;1;2;0;16;94;10;78;0
+2023;classe_comum;Nordeste ;Ceará ;Quixeramobim ;2311405;803;5;21;8;14;0;58;335;44;437;1
+2023;classe_comum;Nordeste ;Ceará ;Quixeré ;2311504;187;1;11;1;4;0;19;76;11;93;1
+2023;classe_comum;Nordeste ;Ceará ;Redenção ;2311603;292;1;11;0;4;0;20;121;8;149;0
+2023;classe_comum;Nordeste ;Ceará ;Reriutaba ;2311702;258;0;6;2;0;0;16;172;14;94;0
+2023;classe_comum;Nordeste ;Ceará ;Russas ;2311801;806;5;13;2;9;0;60;276;40;506;0
+2023;classe_comum;Nordeste ;Ceará ;Saboeiro ;2311900;106;0;3;0;0;0;4;60;1;42;0
+2023;classe_comum;Nordeste ;Ceará ;Salitre ;2311959;136;1;15;1;5;0;18;65;5;50;0
+2023;classe_comum;Nordeste ;Ceará ;Santa Quitéria ;2312205;645;6;11;2;13;0;50;399;28;244;5
+2023;classe_comum;Nordeste ;Ceará ;Santana do Acaraú ;2312007;258;0;4;4;3;0;13;170;9;78;0
+2023;classe_comum;Nordeste ;Ceará ;Santana do Cariri ;2312106;64;0;5;0;1;0;11;26;4;27;0
+2023;classe_comum;Nordeste ;Ceará ;São Benedito ;2312304;498;2;26;2;9;0;22;262;9;198;4
+2023;classe_comum;Nordeste ;Ceará ;São Gonçalo do Amarante ;2312403;691;0;23;1;14;0;49;281;22;383;1
+2023;classe_comum;Nordeste ;Ceará ;São João do Jaguaribe ;2312502;67;0;0;1;0;0;6;45;1;20;0
+2023;classe_comum;Nordeste ;Ceará ;São Luís do Curu ;2312601;90;0;2;0;3;0;0;41;2;56;1
+2023;classe_comum;Nordeste ;Ceará ;Senador Pompeu ;2312700;218;1;17;1;0;0;22;85;6;103;12
+2023;classe_comum;Nordeste ;Ceará ;Senador Sá ;2312809;129;0;10;0;2;0;7;83;6;44;3
+2023;classe_comum;Nordeste ;Ceará ;Sobral ;2312908;2657;11;47;19;25;2;131;1247;71;1320;25
+2023;classe_comum;Nordeste ;Ceará ;Solonópole ;2313005;145;1;6;0;2;0;13;56;10;77;0
+2023;classe_comum;Nordeste ;Ceará ;Tabuleiro do Norte ;2313104;409;0;16;0;1;0;23;210;14;191;0
+2023;classe_comum;Nordeste ;Ceará ;Tamboril ;2313203;197;3;8;2;2;0;19;86;11;103;0
+2023;classe_comum;Nordeste ;Ceará ;Tarrafas ;2313252;50;0;1;0;0;0;5;18;3;29;0
+2023;classe_comum;Nordeste ;Ceará ;Tauá ;2313302;602;3;44;5;9;0;55;239;27;288;4
+2023;classe_comum;Nordeste ;Ceará ;Tejuçuoca ;2313351;284;0;55;4;5;1;13;135;4;84;1
+2023;classe_comum;Nordeste ;Ceará ;Tianguá ;2313401;926;3;24;6;9;0;49;364;39;573;7
+2023;classe_comum;Nordeste ;Ceará ;Trairi ;2313500;579;3;20;3;3;0;42;298;16;242;0
+2023;classe_comum;Nordeste ;Ceará ;Tururu ;2313559;156;0;4;0;7;0;14;100;7;45;0
+2023;classe_comum;Nordeste ;Ceará ;Ubajara ;2313609;409;1;20;2;9;0;27;271;18;101;0
+2023;classe_comum;Nordeste ;Ceará ;Umari ;2313708;72;2;2;0;1;0;6;36;3;30;0
+2023;classe_comum;Nordeste ;Ceará ;Umirim ;2313757;149;0;14;2;1;0;14;69;10;74;1
+2023;classe_comum;Nordeste ;Ceará ;Uruburetama ;2313807;297;0;8;1;1;0;20;158;17;137;2
+2023;classe_comum;Nordeste ;Ceará ;Uruoca ;2313906;136;0;8;0;5;0;13;62;6;65;0
+2023;classe_comum;Nordeste ;Ceará ;Varjota ;2313955;201;1;4;2;2;0;21;127;16;66;0
+2023;classe_comum;Nordeste ;Ceará ;Várzea Alegre ;2314003;673;0;9;3;4;0;21;311;11;370;2
+2023;classe_comum;Nordeste ;Ceará ;Viçosa do Ceará ;2314102;684;1;26;9;13;1;42;438;21;187;2
+2023;classe_exclusiva;Nordeste ;Ceará ;Abaiara ;2300101;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Acarape ;2300150;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Acaraú ;2300200;16;0;1;0;0;0;2;14;3;3;1
+2023;classe_exclusiva;Nordeste ;Ceará ;Acopiara ;2300309;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Aiuaba ;2300408;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Alcântaras ;2300507;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Altaneira ;2300606;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Alto Santo ;2300705;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Amontada ;2300754;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Antonina do Norte ;2300804;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Apuiarés ;2300903;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Aquiraz ;2301000;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Aracati ;2301109;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Aracoiaba ;2301208;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Ararendá ;2301257;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Araripe ;2301307;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Aratuba ;2301406;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Arneiroz ;2301505;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Assaré ;2301604;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Aurora ;2301703;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Baixio ;2301802;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Banabuiú ;2301851;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Barbalha ;2301901;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Barreira ;2301950;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Barro ;2302008;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Barroquinha ;2302057;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Baturité ;2302107;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Beberibe ;2302206;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Bela Cruz ;2302305;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Boa Viagem ;2302404;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Brejo Santo ;2302503;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Camocim ;2302602;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Campos Sales ;2302701;47;0;4;0;1;0;9;44;10;2;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Canindé ;2302800;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Capistrano ;2302909;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Caridade ;2303006;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Cariré ;2303105;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Caririaçu ;2303204;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Cariús ;2303303;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Carnaubal ;2303402;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Cascavel ;2303501;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Catarina ;2303600;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Catunda ;2303659;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Caucaia ;2303709;25;0;0;1;0;0;0;17;0;10;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Cedro ;2303808;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Chaval ;2303907;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Choró ;2303931;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Chorozinho ;2303956;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Coreaú ;2304004;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Crateús ;2304103;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Crato ;2304202;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Croatá ;2304236;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Cruz ;2304251;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Deputado Irapuan Pinheiro ;2304269;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Ereré ;2304277;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Eusébio ;2304285;147;1;6;8;9;0;7;104;5;26;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Farias Brito ;2304301;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Forquilha ;2304350;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Fortaleza ;2304400;487;42;100;156;65;3;5;132;29;20;3
+2023;classe_exclusiva;Nordeste ;Ceará ;Fortim ;2304459;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Frecheirinha ;2304509;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;General Sampaio ;2304608;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Graça ;2304657;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Granja ;2304707;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Granjeiro ;2304806;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Groaíras ;2304905;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Guaiúba ;2304954;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Guaraciaba do Norte ;2305001;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Guaramiranga ;2305100;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Hidrolândia ;2305209;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Horizonte ;2305233;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Ibaretama ;2305266;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Ibiapina ;2305308;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Ibicuitinga ;2305332;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Icapuí ;2305357;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Icó ;2305407;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Iguatu ;2305506;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Independência ;2305605;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Ipaporanga ;2305654;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Ipaumirim ;2305704;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Ipu ;2305803;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Ipueiras ;2305902;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Iracema ;2306009;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Irauçuba ;2306108;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Itaiçaba ;2306207;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Itaitinga ;2306256;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Itapajé ;2306306;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Itapipoca ;2306405;37;0;3;1;0;0;7;29;6;7;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Itapiúna ;2306504;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Itarema ;2306553;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Itatira ;2306603;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Jaguaretama ;2306702;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Jaguaribara ;2306801;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Jaguaribe ;2306900;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Jaguaruana ;2307007;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Jardim ;2307106;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Jati ;2307205;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Jijoca de Jericoacoara ;2307254;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Juazeiro do Norte ;2307304;60;4;8;5;1;0;2;41;2;2;1
+2023;classe_exclusiva;Nordeste ;Ceará ;Jucás ;2307403;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Lavras da Mangabeira ;2307502;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Limoeiro do Norte ;2307601;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Madalena ;2307635;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Maracanaú ;2307650;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Maranguape ;2307700;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Marco ;2307809;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Martinópole ;2307908;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Massapê ;2308005;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Mauriti ;2308104;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Meruoca ;2308203;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Milagres ;2308302;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Milhã ;2308351;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Miraíma ;2308377;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Missão Velha ;2308401;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Mombaça ;2308500;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Monsenhor Tabosa ;2308609;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Morada Nova ;2308708;5;0;0;0;0;0;0;5;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Moraújo ;2308807;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Morrinhos ;2308906;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Mucambo ;2309003;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Mulungu ;2309102;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Nova Olinda ;2309201;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Nova Russas ;2309300;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Novo Oriente ;2309409;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Ocara ;2309458;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Orós ;2309508;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Pacajus ;2309607;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Pacatuba ;2309706;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Pacoti ;2309805;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Pacujá ;2309904;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Palhano ;2310001;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Palmácia ;2310100;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Paracuru ;2310209;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Paraipaba ;2310258;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Parambu ;2310308;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Paramoti ;2310407;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Pedra Branca ;2310506;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Penaforte ;2310605;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Pentecoste ;2310704;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Pereiro ;2310803;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Pindoretama ;2310852;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Piquet Carneiro ;2310902;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Pires Ferreira ;2310951;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Poranga ;2311009;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Porteiras ;2311108;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Potengi ;2311207;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Potiretama ;2311231;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Quiterianópolis ;2311264;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Quixadá ;2311306;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Quixelô ;2311355;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Quixeramobim ;2311405;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Quixeré ;2311504;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Redenção ;2311603;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Reriutaba ;2311702;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Russas ;2311801;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Saboeiro ;2311900;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Salitre ;2311959;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Santa Quitéria ;2312205;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Santana do Acaraú ;2312007;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Santana do Cariri ;2312106;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;São Benedito ;2312304;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;São Gonçalo do Amarante ;2312403;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;São João do Jaguaribe ;2312502;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;São Luís do Curu ;2312601;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Senador Pompeu ;2312700;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Senador Sá ;2312809;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Sobral ;2312908;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Solonópole ;2313005;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Tabuleiro do Norte ;2313104;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Tamboril ;2313203;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Tarrafas ;2313252;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Tauá ;2313302;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Tejuçuoca ;2313351;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Tianguá ;2313401;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Trairi ;2313500;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Tururu ;2313559;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Ubajara ;2313609;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Umari ;2313708;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Umirim ;2313757;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Uruburetama ;2313807;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Uruoca ;2313906;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Varjota ;2313955;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Várzea Alegre ;2314003;0;0;0;0;0;0;0;0;0;0;0
+2023;classe_exclusiva;Nordeste ;Ceará ;Viçosa do Ceará ;2314102;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_comum;Nordeste ;Ceará ;Abaiara ;2300101;105;0;5;0;0;0;4;56;2;46;2
+2024;classe_comum;Nordeste ;Ceará ;Acarape ;2300150;263;0;8;0;2;0;7;117;3;163;0
+2024;classe_comum;Nordeste ;Ceará ;Acaraú ;2300200;954;3;22;4;11;0;40;500;22;442;1
+2024;classe_comum;Nordeste ;Ceará ;Acopiara ;2300309;684;6;21;6;7;0;28;284;18;397;1
+2024;classe_comum;Nordeste ;Ceará ;Aiuaba ;2300408;102;0;2;0;1;0;16;41;2;45;0
+2024;classe_comum;Nordeste ;Ceará ;Alcântaras ;2300507;140;1;3;0;0;0;9;89;7;48;1
+2024;classe_comum;Nordeste ;Ceará ;Altaneira ;2300606;148;0;8;0;1;0;7;77;1;66;3
+2024;classe_comum;Nordeste ;Ceará ;Alto Santo ;2300705;175;1;8;2;0;0;14;81;10;91;0
+2024;classe_comum;Nordeste ;Ceará ;Amontada ;2300754;319;4;10;0;9;0;34;108;22;190;0
+2024;classe_comum;Nordeste ;Ceará ;Antonina do Norte ;2300804;83;0;1;1;0;0;3;24;0;54;0
+2024;classe_comum;Nordeste ;Ceará ;Apuiarés ;2300903;147;0;4;0;3;0;9;43;7;101;1
+2024;classe_comum;Nordeste ;Ceará ;Aquiraz ;2301000;1138;0;23;8;17;0;68;435;39;688;1
+2024;classe_comum;Nordeste ;Ceará ;Aracati ;2301109;1285;2;30;16;23;0;67;625;47;641;4
+2024;classe_comum;Nordeste ;Ceará ;Aracoiaba ;2301208;468;0;24;3;3;0;27;172;17;292;0
+2024;classe_comum;Nordeste ;Ceará ;Ararendá ;2301257;157;0;5;1;1;0;10;55;5;85;15
+2024;classe_comum;Nordeste ;Ceará ;Araripe ;2301307;310;1;12;8;4;1;19;169;19;147;0
+2024;classe_comum;Nordeste ;Ceará ;Aratuba ;2301406;240;0;7;0;1;0;16;107;11;144;0
+2024;classe_comum;Nordeste ;Ceará ;Arneiroz ;2301505;64;0;7;1;0;0;11;33;8;24;0
+2024;classe_comum;Nordeste ;Ceará ;Assaré ;2301604;289;0;8;2;6;0;8;185;6;106;0
+2024;classe_comum;Nordeste ;Ceará ;Aurora ;2301703;259;0;5;1;3;0;17;77;7;185;1
+2024;classe_comum;Nordeste ;Ceará ;Baixio ;2301802;69;0;2;0;1;0;0;54;0;25;0
+2024;classe_comum;Nordeste ;Ceará ;Banabuiú ;2301851;232;1;7;1;2;0;16;105;7;123;0
+2024;classe_comum;Nordeste ;Ceará ;Barbalha ;2301901;1128;1;24;5;16;0;40;663;17;424;28
+2024;classe_comum;Nordeste ;Ceará ;Barreira ;2301950;581;1;18;3;6;0;15;360;15;229;0
+2024;classe_comum;Nordeste ;Ceará ;Barro ;2302008;135;1;4;0;2;0;11;43;3;89;0
+2024;classe_comum;Nordeste ;Ceará ;Barroquinha ;2302057;357;0;11;2;7;0;6;197;7;158;1
+2024;classe_comum;Nordeste ;Ceará ;Baturité ;2302107;537;1;12;2;8;0;36;322;18;250;1
+2024;classe_comum;Nordeste ;Ceará ;Beberibe ;2302206;598;2;15;3;11;1;41;216;23;352;6
+2024;classe_comum;Nordeste ;Ceará ;Bela Cruz ;2302305;348;3;15;2;0;0;28;157;16;178;1
+2024;classe_comum;Nordeste ;Ceará ;Boa Viagem ;2302404;1208;1;13;4;7;0;52;788;22;537;1
+2024;classe_comum;Nordeste ;Ceará ;Brejo Santo ;2302503;831;1;29;10;17;0;42;519;33;303;0
+2024;classe_comum;Nordeste ;Ceará ;Camocim ;2302602;851;2;12;8;9;0;45;270;12;579;2
+2024;classe_comum;Nordeste ;Ceará ;Campos Sales ;2302701;220;0;5;1;2;0;16;127;11;95;1
+2024;classe_comum;Nordeste ;Ceará ;Canindé ;2302800;1245;2;41;11;17;0;85;389;38;790;3
+2024;classe_comum;Nordeste ;Ceará ;Capistrano ;2302909;253;1;3;0;1;0;30;86;14;153;1
+2024;classe_comum;Nordeste ;Ceará ;Caridade ;2303006;284;0;8;4;2;0;16;129;8;176;3
+2024;classe_comum;Nordeste ;Ceará ;Cariré ;2303105;195;0;7;1;1;0;13;105;8;87;1
+2024;classe_comum;Nordeste ;Ceará ;Caririaçu ;2303204;341;1;11;3;5;0;23;164;15;178;1
+2024;classe_comum;Nordeste ;Ceará ;Cariús ;2303303;205;1;13;0;1;0;8;65;5;127;0
+2024;classe_comum;Nordeste ;Ceará ;Carnaubal ;2303402;268;0;14;3;3;0;17;121;9;134;0
+2024;classe_comum;Nordeste ;Ceará ;Cascavel ;2303501;1012;3;17;3;10;0;28;300;11;702;1
+2024;classe_comum;Nordeste ;Ceará ;Catarina ;2303600;125;0;2;3;1;1;8;29;4;94;0
+2024;classe_comum;Nordeste ;Ceará ;Catunda ;2303659;159;5;1;5;0;0;13;117;6;31;0
+2024;classe_comum;Nordeste ;Ceará ;Caucaia ;2303709;5127;2;73;23;56;1;231;1270;112;3795;24
+2024;classe_comum;Nordeste ;Ceará ;Cedro ;2303808;375;0;8;1;3;0;15;221;13;155;0
+2024;classe_comum;Nordeste ;Ceará ;Chaval ;2303907;220;0;2;0;0;0;4;96;2;146;1
+2024;classe_comum;Nordeste ;Ceará ;Choró ;2303931;190;1;8;3;5;0;16;57;6;112;3
+2024;classe_comum;Nordeste ;Ceará ;Chorozinho ;2303956;326;0;7;2;2;0;9;150;2;169;2
+2024;classe_comum;Nordeste ;Ceará ;Coreaú ;2304004;326;0;5;1;6;0;17;175;11;148;0
+2024;classe_comum;Nordeste ;Ceará ;Crateús ;2304103;1125;4;33;14;7;0;45;573;40;569;0
+2024;classe_comum;Nordeste ;Ceará ;Crato ;2304202;2558;5;57;11;22;3;78;1477;41;1130;12
+2024;classe_comum;Nordeste ;Ceará ;Croatá ;2304236;214;0;10;3;3;0;18;95;9;108;0
+2024;classe_comum;Nordeste ;Ceará ;Cruz ;2304251;272;1;7;5;6;0;21;51;8;196;2
+2024;classe_comum;Nordeste ;Ceará ;Deputado Irapuan Pinheiro ;2304269;85;0;3;1;1;0;6;33;4;48;1
+2024;classe_comum;Nordeste ;Ceará ;Ereré ;2304277;66;0;0;0;1;0;1;56;1;14;0
+2024;classe_comum;Nordeste ;Ceará ;Eusébio ;2304285;1125;2;21;3;12;0;49;342;15;735;16
+2024;classe_comum;Nordeste ;Ceará ;Farias Brito ;2304301;338;0;12;2;3;0;24;223;8;89;0
+2024;classe_comum;Nordeste ;Ceará ;Forquilha ;2304350;483;0;12;2;6;0;10;266;7;222;0
+2024;classe_comum;Nordeste ;Ceará ;Fortaleza ;2304400;27778;46;331;120;254;3;1087;9169;244;17895;192
+2024;classe_comum;Nordeste ;Ceará ;Fortim ;2304459;177;0;5;2;1;0;21;90;15;80;0
+2024;classe_comum;Nordeste ;Ceará ;Frecheirinha ;2304509;288;3;0;1;0;0;13;209;7;107;0
+2024;classe_comum;Nordeste ;Ceará ;General Sampaio ;2304608;91;0;5;0;2;0;6;41;3;48;0
+2024;classe_comum;Nordeste ;Ceará ;Graça ;2304657;259;0;7;2;0;0;12;144;6;108;6
+2024;classe_comum;Nordeste ;Ceará ;Granja ;2304707;681;1;14;6;8;0;45;320;16;363;1
+2024;classe_comum;Nordeste ;Ceará ;Granjeiro ;2304806;64;0;1;0;0;0;0;40;0;43;1
+2024;classe_comum;Nordeste ;Ceará ;Groaíras ;2304905;208;0;3;2;0;0;11;131;10;80;1
+2024;classe_comum;Nordeste ;Ceará ;Guaiúba ;2304954;352;0;10;1;0;0;19;152;12;220;0
+2024;classe_comum;Nordeste ;Ceará ;Guaraciaba do Norte ;2305001;536;5;18;4;7;0;42;207;19;303;1
+2024;classe_comum;Nordeste ;Ceará ;Guaramiranga ;2305100;138;0;2;0;1;0;1;77;0;64;0
+2024;classe_comum;Nordeste ;Ceará ;Hidrolândia ;2305209;128;0;4;0;5;0;12;73;7;55;0
+2024;classe_comum;Nordeste ;Ceará ;Horizonte ;2305233;1151;2;35;5;10;0;49;451;24;660;1
+2024;classe_comum;Nordeste ;Ceará ;Ibaretama ;2305266;186;0;21;5;1;0;25;88;19;69;0
+2024;classe_comum;Nordeste ;Ceará ;Ibiapina ;2305308;266;1;11;1;4;0;22;142;17;117;2
+2024;classe_comum;Nordeste ;Ceará ;Ibicuitinga ;2305332;238;2;9;1;2;0;10;128;6;102;1
+2024;classe_comum;Nordeste ;Ceará ;Icapuí ;2305357;262;1;7;0;1;0;16;103;4;142;0
+2024;classe_comum;Nordeste ;Ceará ;Icó ;2305407;679;2;23;7;10;0;49;321;30;352;2
+2024;classe_comum;Nordeste ;Ceará ;Iguatu ;2305506;1531;4;12;10;6;0;74;568;38;965;0
+2024;classe_comum;Nordeste ;Ceará ;Independência ;2305605;152;0;2;3;6;0;9;81;1;68;0
+2024;classe_comum;Nordeste ;Ceará ;Ipaporanga ;2305654;149;0;6;1;2;0;8;80;9;69;0
+2024;classe_comum;Nordeste ;Ceará ;Ipaumirim ;2305704;219;0;4;1;4;0;6;141;6;88;0
+2024;classe_comum;Nordeste ;Ceará ;Ipu ;2305803;604;1;11;5;1;0;24;378;14;225;3
+2024;classe_comum;Nordeste ;Ceará ;Ipueiras ;2305902;511;2;33;6;3;1;31;197;13;276;0
+2024;classe_comum;Nordeste ;Ceará ;Iracema ;2306009;235;0;2;0;1;0;11;141;2;108;0
+2024;classe_comum;Nordeste ;Ceará ;Irauçuba ;2306108;675;0;17;3;4;0;21;461;16;225;1
+2024;classe_comum;Nordeste ;Ceará ;Itaiçaba ;2306207;100;1;5;1;1;0;14;39;6;47;0
+2024;classe_comum;Nordeste ;Ceará ;Itaitinga ;2306256;1085;1;12;1;7;0;35;480;16;631;2
+2024;classe_comum;Nordeste ;Ceará ;Itapajé ;2306306;798;0;18;5;3;0;45;319;21;495;2
+2024;classe_comum;Nordeste ;Ceará ;Itapipoca ;2306405;2320;4;91;13;21;0;156;1144;70;1050;6
+2024;classe_comum;Nordeste ;Ceará ;Itapiúna ;2306504;353;0;7;3;2;0;27;174;12;184;0
+2024;classe_comum;Nordeste ;Ceará ;Itarema ;2306553;473;1;22;4;6;0;30;208;16;259;1
+2024;classe_comum;Nordeste ;Ceará ;Itatira ;2306603;545;3;14;1;5;0;43;359;26;182;0
+2024;classe_comum;Nordeste ;Ceará ;Jaguaretama ;2306702;203;0;5;1;0;0;14;132;10;70;1
+2024;classe_comum;Nordeste ;Ceará ;Jaguaribara ;2306801;174;1;4;0;1;0;14;91;11;78;2
+2024;classe_comum;Nordeste ;Ceará ;Jaguaribe ;2306900;841;2;14;2;4;0;26;675;15;185;2
+2024;classe_comum;Nordeste ;Ceará ;Jaguaruana ;2307007;1001;1;11;3;4;0;27;493;17;573;9
+2024;classe_comum;Nordeste ;Ceará ;Jardim ;2307106;299;0;10;1;4;0;19;141;10;139;1
+2024;classe_comum;Nordeste ;Ceará ;Jati ;2307205;98;0;1;0;1;0;10;43;3;46;0
+2024;classe_comum;Nordeste ;Ceará ;Jijoca de Jericoacoara ;2307254;398;1;8;1;5;0;16;99;4;278;2
+2024;classe_comum;Nordeste ;Ceará ;Juazeiro do Norte ;2307304;3170;6;60;22;32;2;122;1048;64;2136;29
+2024;classe_comum;Nordeste ;Ceará ;Jucás ;2307403;588;0;10;3;4;0;26;143;9;443;3
+2024;classe_comum;Nordeste ;Ceará ;Lavras da Mangabeira ;2307502;217;0;3;0;2;0;11;74;4;156;0
+2024;classe_comum;Nordeste ;Ceará ;Limoeiro do Norte ;2307601;1048;2;35;12;9;1;35;541;23;494;5
+2024;classe_comum;Nordeste ;Ceará ;Madalena ;2307635;282;2;18;1;4;0;15;89;14;195;1
+2024;classe_comum;Nordeste ;Ceará ;Maracanaú ;2307650;4092;5;59;23;44;0;140;1610;92;2584;20
+2024;classe_comum;Nordeste ;Ceará ;Maranguape ;2307700;1628;5;22;8;16;0;59;480;38;1182;3
+2024;classe_comum;Nordeste ;Ceará ;Marco ;2307809;339;1;4;1;5;0;32;148;19;176;2
+2024;classe_comum;Nordeste ;Ceará ;Martinópole ;2307908;184;0;7;1;0;0;7;98;1;80;0
+2024;classe_comum;Nordeste ;Ceará ;Massapê ;2308005;490;0;34;1;3;0;55;210;26;242;5
+2024;classe_comum;Nordeste ;Ceará ;Mauriti ;2308104;670;2;14;8;6;0;52;312;29;365;1
+2024;classe_comum;Nordeste ;Ceará ;Meruoca ;2308203;189;0;6;0;0;0;6;119;4;77;0
+2024;classe_comum;Nordeste ;Ceará ;Milagres ;2308302;323;0;13;4;5;0;24;198;19;146;0
+2024;classe_comum;Nordeste ;Ceará ;Milhã ;2308351;132;0;1;0;1;0;18;33;9;95;0
+2024;classe_comum;Nordeste ;Ceará ;Miraíma ;2308377;151;0;5;1;1;0;13;67;8;79;0
+2024;classe_comum;Nordeste ;Ceará ;Missão Velha ;2308401;440;0;13;4;1;0;31;290;15;133;0
+2024;classe_comum;Nordeste ;Ceará ;Mombaça ;2308500;345;0;9;0;9;0;8;143;6;212;0
+2024;classe_comum;Nordeste ;Ceará ;Monsenhor Tabosa ;2308609;247;0;7;4;4;0;15;79;8;167;2
+2024;classe_comum;Nordeste ;Ceará ;Morada Nova ;2308708;1139;1;18;7;13;0;45;745;20;367;17
+2024;classe_comum;Nordeste ;Ceará ;Moraújo ;2308807;143;0;2;2;1;0;8;82;8;63;0
+2024;classe_comum;Nordeste ;Ceará ;Morrinhos ;2308906;203;0;4;1;4;0;19;73;1;109;1
+2024;classe_comum;Nordeste ;Ceará ;Mucambo ;2309003;150;0;2;1;1;0;7;46;2;103;0
+2024;classe_comum;Nordeste ;Ceará ;Mulungu ;2309102;200;0;1;3;1;0;10;77;1;118;1
+2024;classe_comum;Nordeste ;Ceará ;Nova Olinda ;2309201;190;0;9;1;0;0;10;104;5;85;0
+2024;classe_comum;Nordeste ;Ceará ;Nova Russas ;2309300;404;1;19;8;3;0;23;169;9;197;1
+2024;classe_comum;Nordeste ;Ceará ;Novo Oriente ;2309409;280;0;10;3;7;0;30;118;21;146;3
+2024;classe_comum;Nordeste ;Ceará ;Ocara ;2309458;409;2;26;1;5;0;21;166;15;224;1
+2024;classe_comum;Nordeste ;Ceará ;Orós ;2309508;305;0;6;0;2;0;9;147;6;174;0
+2024;classe_comum;Nordeste ;Ceará ;Pacajus ;2309607;1468;3;19;3;7;0;42;878;21;596;2
+2024;classe_comum;Nordeste ;Ceará ;Pacatuba ;2309706;1003;1;8;7;17;0;48;327;17;712;2
+2024;classe_comum;Nordeste ;Ceará ;Pacoti ;2309805;284;0;5;1;4;0;16;187;7;88;0
+2024;classe_comum;Nordeste ;Ceará ;Pacujá ;2309904;131;0;5;0;4;0;10;78;9;56;0
+2024;classe_comum;Nordeste ;Ceará ;Palhano ;2310001;188;0;2;0;2;0;7;109;4;88;0
+2024;classe_comum;Nordeste ;Ceará ;Palmácia ;2310100;211;0;9;1;4;0;7;107;2;93;1
+2024;classe_comum;Nordeste ;Ceará ;Paracuru ;2310209;515;0;6;2;6;0;14;224;3;295;1
+2024;classe_comum;Nordeste ;Ceará ;Paraipaba ;2310258;500;1;12;1;3;0;17;232;11;283;1
+2024;classe_comum;Nordeste ;Ceará ;Parambu ;2310308;324;1;23;3;1;0;18;148;15;180;0
+2024;classe_comum;Nordeste ;Ceará ;Paramoti ;2310407;149;0;5;1;3;0;12;94;6;56;0
+2024;classe_comum;Nordeste ;Ceará ;Pedra Branca ;2310506;285;0;9;2;3;0;23;111;15;161;0
+2024;classe_comum;Nordeste ;Ceará ;Penaforte ;2310605;53;0;3;1;2;0;5;30;1;17;0
+2024;classe_comum;Nordeste ;Ceará ;Pentecoste ;2310704;629;0;9;3;4;0;25;277;16;348;0
+2024;classe_comum;Nordeste ;Ceará ;Pereiro ;2310803;351;0;7;3;2;0;10;255;6;82;0
+2024;classe_comum;Nordeste ;Ceará ;Pindoretama ;2310852;343;1;8;0;3;0;17;90;11;254;0
+2024;classe_comum;Nordeste ;Ceará ;Piquet Carneiro ;2310902;206;0;2;0;6;1;14;133;14;69;1
+2024;classe_comum;Nordeste ;Ceará ;Pires Ferreira ;2310951;68;0;0;1;0;0;2;37;1;33;0
+2024;classe_comum;Nordeste ;Ceará ;Poranga ;2311009;214;1;48;3;1;0;17;73;5;82;2
+2024;classe_comum;Nordeste ;Ceará ;Porteiras ;2311108;427;0;4;1;6;1;20;353;14;103;0
+2024;classe_comum;Nordeste ;Ceará ;Potengi ;2311207;66;0;1;4;0;0;2;12;1;47;1
+2024;classe_comum;Nordeste ;Ceará ;Potiretama ;2311231;120;0;2;2;0;0;4;78;4;44;1
+2024;classe_comum;Nordeste ;Ceará ;Quiterianópolis ;2311264;212;0;16;1;7;0;32;115;17;72;0
+2024;classe_comum;Nordeste ;Ceará ;Quixadá ;2311306;1866;4;24;7;8;0;47;1015;17;848;12
+2024;classe_comum;Nordeste ;Ceará ;Quixelô ;2311355;227;0;9;0;2;0;13;94;10;124;0
+2024;classe_comum;Nordeste ;Ceará ;Quixeramobim ;2311405;1006;3;24;7;11;0;54;307;38;673;2
+2024;classe_comum;Nordeste ;Ceará ;Quixeré ;2311504;256;0;12;1;5;0;15;78;8;163;0
+2024;classe_comum;Nordeste ;Ceará ;Redenção ;2311603;415;1;15;0;4;0;18;121;10;282;1
+2024;classe_comum;Nordeste ;Ceará ;Reriutaba ;2311702;297;0;4;2;0;0;18;188;15;130;3
+2024;classe_comum;Nordeste ;Ceará ;Russas ;2311801;1059;5;11;3;8;0;62;338;45;719;2
+2024;classe_comum;Nordeste ;Ceará ;Saboeiro ;2311900;135;0;4;0;0;0;4;48;1;86;0
+2024;classe_comum;Nordeste ;Ceará ;Salitre ;2311959;191;1;17;0;5;0;18;77;8;101;0
+2024;classe_comum;Nordeste ;Ceará ;Santa Quitéria ;2312205;698;4;12;6;10;0;50;373;30;333;4
+2024;classe_comum;Nordeste ;Ceará ;Santana do Acaraú ;2312007;293;0;6;4;3;0;9;177;5;113;0
+2024;classe_comum;Nordeste ;Ceará ;Santana do Cariri ;2312106;85;1;3;1;2;0;8;26;4;51;0
+2024;classe_comum;Nordeste ;Ceará ;São Benedito ;2312304;525;3;19;2;6;0;23;252;8;243;12
+2024;classe_comum;Nordeste ;Ceará ;São Gonçalo do Amarante ;2312403;985;0;27;2;18;0;45;284;23;671;0
+2024;classe_comum;Nordeste ;Ceará ;São João do Jaguaribe ;2312502;105;0;1;1;1;0;5;49;3;60;0
+2024;classe_comum;Nordeste ;Ceará ;São Luís do Curu ;2312601;141;0;2;0;0;0;0;28;2;126;0
+2024;classe_comum;Nordeste ;Ceará ;Senador Pompeu ;2312700;284;0;13;1;1;0;23;85;8;174;13
+2024;classe_comum;Nordeste ;Ceará ;Senador Sá ;2312809;159;0;15;0;2;0;11;92;7;63;4
+2024;classe_comum;Nordeste ;Ceará ;Sobral ;2312908;3221;11;53;15;27;2;132;1294;72;1907;12
+2024;classe_comum;Nordeste ;Ceará ;Solonópole ;2313005;186;0;9;0;2;0;12;58;8;114;0
+2024;classe_comum;Nordeste ;Ceará ;Tabuleiro do Norte ;2313104;474;0;15;0;1;0;26;194;13;276;0
+2024;classe_comum;Nordeste ;Ceará ;Tamboril ;2313203;251;3;8;3;0;0;13;120;11;126;0
+2024;classe_comum;Nordeste ;Ceará ;Tarrafas ;2313252;76;1;2;0;0;0;6;19;2;52;0
+2024;classe_comum;Nordeste ;Ceará ;Tauá ;2313302;708;4;38;5;10;0;51;313;30;363;3
+2024;classe_comum;Nordeste ;Ceará ;Tejuçuoca ;2313351;320;0;52;4;5;0;14;141;4;119;0
+2024;classe_comum;Nordeste ;Ceará ;Tianguá ;2313401;1256;2;42;7;15;0;58;371;50;894;7
+2024;classe_comum;Nordeste ;Ceará ;Trairi ;2313500;754;4;18;4;5;0;41;285;16;440;0
+2024;classe_comum;Nordeste ;Ceará ;Tururu ;2313559;194;0;1;0;6;0;15;90;6;92;0
+2024;classe_comum;Nordeste ;Ceará ;Ubajara ;2313609;464;1;17;2;6;1;25;252;19;218;1
+2024;classe_comum;Nordeste ;Ceará ;Umari ;2313708;80;2;3;0;0;0;4;28;2;45;0
+2024;classe_comum;Nordeste ;Ceará ;Umirim ;2313757;197;0;7;2;5;0;14;69;10;129;1
+2024;classe_comum;Nordeste ;Ceará ;Uruburetama ;2313807;349;0;8;1;0;0;17;137;9;203;2
+2024;classe_comum;Nordeste ;Ceará ;Uruoca ;2313906;171;0;8;1;4;0;14;62;7;104;0
+2024;classe_comum;Nordeste ;Ceará ;Varjota ;2313955;239;2;5;1;2;0;25;133;16;93;0
+2024;classe_comum;Nordeste ;Ceará ;Várzea Alegre ;2314003;845;0;11;4;4;0;24;282;12;590;2
+2024;classe_comum;Nordeste ;Ceará ;Viçosa do Ceará ;2314102;800;3;19;13;14;1;34;450;19;322;2
+2024;classe_exclusiva;Nordeste ;Ceará ;Abaiara ;2300101;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Acarape ;2300150;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Acaraú ;2300200;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Acopiara ;2300309;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Aiuaba ;2300408;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Alcântaras ;2300507;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Altaneira ;2300606;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Alto Santo ;2300705;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Amontada ;2300754;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Antonina do Norte ;2300804;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Apuiarés ;2300903;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Aquiraz ;2301000;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Aracati ;2301109;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Aracoiaba ;2301208;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Ararendá ;2301257;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Araripe ;2301307;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Aratuba ;2301406;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Arneiroz ;2301505;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Assaré ;2301604;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Aurora ;2301703;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Baixio ;2301802;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Banabuiú ;2301851;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Barbalha ;2301901;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Barreira ;2301950;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Barro ;2302008;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Barroquinha ;2302057;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Baturité ;2302107;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Beberibe ;2302206;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Bela Cruz ;2302305;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Boa Viagem ;2302404;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Brejo Santo ;2302503;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Camocim ;2302602;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Campos Sales ;2302701;49;0;4;0;1;0;10;46;11;3;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Canindé ;2302800;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Capistrano ;2302909;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Caridade ;2303006;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Cariré ;2303105;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Caririaçu ;2303204;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Cariús ;2303303;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Carnaubal ;2303402;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Cascavel ;2303501;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Catarina ;2303600;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Catunda ;2303659;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Caucaia ;2303709;6;0;0;0;0;0;0;3;0;6;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Cedro ;2303808;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Chaval ;2303907;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Choró ;2303931;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Chorozinho ;2303956;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Coreaú ;2304004;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Crateús ;2304103;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Crato ;2304202;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Croatá ;2304236;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Cruz ;2304251;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Deputado Irapuan Pinheiro ;2304269;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Ereré ;2304277;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Eusébio ;2304285;163;1;5;5;11;0;8;115;4;33;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Farias Brito ;2304301;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Forquilha ;2304350;20;0;0;1;0;0;1;19;1;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Fortaleza ;2304400;478;41;108;143;84;3;8;109;29;23;2
+2024;classe_exclusiva;Nordeste ;Ceará ;Fortim ;2304459;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Frecheirinha ;2304509;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;General Sampaio ;2304608;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Graça ;2304657;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Granja ;2304707;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Granjeiro ;2304806;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Groaíras ;2304905;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Guaiúba ;2304954;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Guaraciaba do Norte ;2305001;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Guaramiranga ;2305100;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Hidrolândia ;2305209;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Horizonte ;2305233;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Ibaretama ;2305266;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Ibiapina ;2305308;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Ibicuitinga ;2305332;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Icapuí ;2305357;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Icó ;2305407;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Iguatu ;2305506;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Independência ;2305605;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Ipaporanga ;2305654;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Ipaumirim ;2305704;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Ipu ;2305803;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Ipueiras ;2305902;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Iracema ;2306009;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Irauçuba ;2306108;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Itaiçaba ;2306207;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Itaitinga ;2306256;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Itapajé ;2306306;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Itapipoca ;2306405;41;0;2;0;0;0;6;33;5;13;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Itapiúna ;2306504;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Itarema ;2306553;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Itatira ;2306603;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Jaguaretama ;2306702;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Jaguaribara ;2306801;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Jaguaribe ;2306900;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Jaguaruana ;2307007;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Jardim ;2307106;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Jati ;2307205;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Jijoca de Jericoacoara ;2307254;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Juazeiro do Norte ;2307304;3;0;0;3;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Jucás ;2307403;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Lavras da Mangabeira ;2307502;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Limoeiro do Norte ;2307601;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Madalena ;2307635;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Maracanaú ;2307650;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Maranguape ;2307700;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Marco ;2307809;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Martinópole ;2307908;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Massapê ;2308005;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Mauriti ;2308104;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Meruoca ;2308203;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Milagres ;2308302;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Milhã ;2308351;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Miraíma ;2308377;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Missão Velha ;2308401;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Mombaça ;2308500;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Monsenhor Tabosa ;2308609;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Morada Nova ;2308708;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Moraújo ;2308807;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Morrinhos ;2308906;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Mucambo ;2309003;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Mulungu ;2309102;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Nova Olinda ;2309201;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Nova Russas ;2309300;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Novo Oriente ;2309409;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Ocara ;2309458;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Orós ;2309508;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Pacajus ;2309607;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Pacatuba ;2309706;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Pacoti ;2309805;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Pacujá ;2309904;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Palhano ;2310001;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Palmácia ;2310100;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Paracuru ;2310209;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Paraipaba ;2310258;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Parambu ;2310308;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Paramoti ;2310407;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Pedra Branca ;2310506;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Penaforte ;2310605;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Pentecoste ;2310704;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Pereiro ;2310803;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Pindoretama ;2310852;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Piquet Carneiro ;2310902;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Pires Ferreira ;2310951;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Poranga ;2311009;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Porteiras ;2311108;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Potengi ;2311207;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Potiretama ;2311231;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Quiterianópolis ;2311264;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Quixadá ;2311306;1;0;0;0;0;0;0;0;0;1;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Quixelô ;2311355;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Quixeramobim ;2311405;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Quixeré ;2311504;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Redenção ;2311603;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Reriutaba ;2311702;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Russas ;2311801;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Saboeiro ;2311900;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Salitre ;2311959;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Santa Quitéria ;2312205;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Santana do Acaraú ;2312007;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Santana do Cariri ;2312106;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;São Benedito ;2312304;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;São Gonçalo do Amarante ;2312403;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;São João do Jaguaribe ;2312502;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;São Luís do Curu ;2312601;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Senador Pompeu ;2312700;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Senador Sá ;2312809;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Sobral ;2312908;1;0;0;0;0;0;0;0;0;1;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Solonópole ;2313005;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Tabuleiro do Norte ;2313104;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Tamboril ;2313203;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Tarrafas ;2313252;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Tauá ;2313302;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Tejuçuoca ;2313351;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Tianguá ;2313401;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Trairi ;2313500;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Tururu ;2313559;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Ubajara ;2313609;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Umari ;2313708;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Umirim ;2313757;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Uruburetama ;2313807;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Uruoca ;2313906;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Varjota ;2313955;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Várzea Alegre ;2314003;0;0;0;0;0;0;0;0;0;0;0
+2024;classe_exclusiva;Nordeste ;Ceará ;Viçosa do Ceará ;2314102;0;0;0;0;0;0;0;0;0;0;0

@@ -1,0 +1,67 @@
+[2026-11-30 09:57:16] ----- Início: Censo Escolar CE [2022, 2023, 2024] -----
+[2026-11-30 09:57:17] Extrair: ERRO - 0.408s - Erro de certificado SSL em https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2022.zip. Baixe manualmente pelo navegador e salve como C:\Users\weyne\Downloads\pipeline_censo_escolar\pipeline\data\raw\microdados_censo_escolar_2022.zip
+[2026-11-30 09:57:17] ----- Pipeline interrompida em 'Extrair' -----
+[2026-11-30 09:59:27] ----- Início: Censo Escolar CE [2022, 2023, 2024] -----
+[2026-11-30 09:59:38] Extrair > microdados 2022: download concluído (26 MB)
+[2026-11-30 09:59:40] Extrair > microdados 2022: 10,859 escolas de CE
+[2026-11-30 09:59:55] Extrair > microdados 2023: download concluído (32 MB)
+[2026-11-30 09:59:56] Extrair > microdados 2023: 10,648 escolas de CE
+[2026-11-30 10:00:12] Extrair > microdados 2024: download concluído (34 MB)
+[2026-11-30 10:00:14] Extrair > microdados 2024: 10,149 escolas de CE
+[2026-11-30 10:00:14] Extrair > microdados: 31,656 registros salvos em input.csv
+[2026-11-30 10:00:14] Extrair > sinopse 2022: usando arquivo local sinopse_estatistica_censo_escolar_2022.zip
+[2026-11-30 10:00:14] Extrair > sinopse 2022: aba '1.44' não confere, procurando pelo título
+[2026-11-30 10:00:17] Extrair > sinopse 2022: aba '1.43' (classe_comum) com 184 municípios de CE
+[2026-11-30 10:00:17] Extrair > sinopse 2022: aba '1.50' não confere, procurando pelo título
+[2026-11-30 10:00:20] Extrair > sinopse 2022: aba '1.49' (classe_exclusiva) com 184 municípios de CE
+[2026-11-30 10:00:20] Extrair > sinopse 2023: usando arquivo local sinopse_estatistica_censo_escolar_2023.zip
+[2026-11-30 10:00:22] Extrair > sinopse 2023: aba '1.44' (classe_comum) com 184 municípios de CE
+[2026-11-30 10:00:23] Extrair > sinopse 2023: aba '1.50' (classe_exclusiva) com 184 municípios de CE
+[2026-11-30 10:00:23] Extrair > sinopse 2024: usando arquivo local sinopse_estatistica_censo_escolar_2024.zip
+[2026-11-30 10:00:26] Extrair > sinopse 2024: aba '1.44' (classe_comum) com 184 municípios de CE
+[2026-11-30 10:00:26] Extrair > sinopse 2024: aba '1.50' (classe_exclusiva) com 184 municípios de CE
+[2026-11-30 10:00:26] Extrair > sinopse: 1,104 registros salvos em input_tea.csv
+[2026-11-30 10:00:26] Extrair > total geral: 32,760 registros
+[2026-11-30 10:00:26] Extrair: OK - 58.993s
+[2026-11-30 10:00:26] Transformar > escolas: 9,082 removidas (paralisadas/extintas, duplicadas ou sem matrícula)
+[2026-11-30 10:00:26] Transformar > escolas: 31,656 lidas, 22,574 mantidas em stage.csv
+[2026-11-30 10:00:26] Transformar > TEA 2022: 184 municípios, 26,989 matrículas de TEA
+[2026-11-30 10:00:26] Transformar > TEA 2023: 184 municípios, 44,282 matrículas de TEA
+[2026-11-30 10:00:26] Transformar > TEA 2024: 184 municípios, 69,888 matrículas de TEA
+[2026-11-30 10:00:26] Transformar > TEA: 552 linhas (município x ano) em stage_tea.csv
+[2026-11-30 10:00:26] Transformar: OK - 0.191s
+[2026-11-30 10:00:27] Carregar > 184 municípios x 3 anos = 552 linhas em output.csv e censo_escolar.db
+[2026-11-30 10:00:27] Carregar: OK - 0.202s
+[2026-11-30 10:00:27] ----- Fim: Censo Escolar CE [2022, 2023, 2024] (59.387s) -----
+[2026-11-30 10:36:10] ----- Início: Censo Escolar CE [2022, 2023, 2024] -----
+[2026-11-30 10:36:10] Extrair > microdados 2022: usando arquivo local microdados_censo_escolar_2022.zip
+[2026-11-30 10:36:11] Extrair > microdados 2022: 10,859 escolas de CE
+[2026-11-30 10:36:11] Extrair > microdados 2023: usando arquivo local microdados_censo_escolar_2023.zip
+[2026-11-30 10:36:13] Extrair > microdados 2023: 10,648 escolas de CE
+[2026-11-30 10:36:13] Extrair > microdados 2024: usando arquivo local microdados_censo_escolar_2024.zip
+[2026-11-30 10:36:14] Extrair > microdados 2024: 10,149 escolas de CE
+[2026-11-30 10:36:15] Extrair > microdados: 31,656 registros salvos em input.csv
+[2026-11-30 10:36:15] Extrair > sinopse 2022: usando arquivo local sinopse_estatistica_censo_escolar_2022.zip
+[2026-11-30 10:36:15] Extrair > sinopse 2022: aba '1.44' não confere, procurando pelo título
+[2026-11-30 10:36:18] Extrair > sinopse 2022: aba '1.43' (classe_comum) com 184 municípios de CE
+[2026-11-30 10:36:18] Extrair > sinopse 2022: aba '1.50' não confere, procurando pelo título
+[2026-11-30 10:36:21] Extrair > sinopse 2022: aba '1.49' (classe_exclusiva) com 184 municípios de CE
+[2026-11-30 10:36:21] Extrair > sinopse 2023: usando arquivo local sinopse_estatistica_censo_escolar_2023.zip
+[2026-11-30 10:36:21] Extrair > sinopse 2023: aba '1.44' (classe_comum) com 184 municípios de CE
+[2026-11-30 10:36:22] Extrair > sinopse 2023: aba '1.50' (classe_exclusiva) com 184 municípios de CE
+[2026-11-30 10:36:22] Extrair > sinopse 2024: usando arquivo local sinopse_estatistica_censo_escolar_2024.zip
+[2026-11-30 10:36:23] Extrair > sinopse 2024: aba '1.44' (classe_comum) com 184 municípios de CE
+[2026-11-30 10:36:23] Extrair > sinopse 2024: aba '1.50' (classe_exclusiva) com 184 municípios de CE
+[2026-11-30 10:36:23] Extrair > sinopse: 1,104 registros salvos em input_tea.csv
+[2026-11-30 10:36:23] Extrair > total geral: 32,760 registros
+[2026-11-30 10:36:23] Extrair: OK - 13.362s
+[2026-11-30 10:36:23] Transformar > escolas: 9,082 removidas (paralisadas/extintas, duplicadas ou sem matrícula)
+[2026-11-30 10:36:23] Transformar > escolas: 31,656 lidas, 22,574 mantidas em stage.csv
+[2026-11-30 10:36:24] Transformar > TEA 2022: 184 municípios, 26,989 matrículas de TEA
+[2026-11-30 10:36:24] Transformar > TEA 2023: 184 municípios, 44,282 matrículas de TEA
+[2026-11-30 10:36:24] Transformar > TEA 2024: 184 municípios, 69,888 matrículas de TEA
+[2026-11-30 10:36:24] Transformar > TEA: 552 linhas (município x ano) em stage_tea.csv
+[2026-11-30 10:36:24] Transformar: OK - 0.183s
+[2026-11-30 10:36:24] Carregar > 184 municípios x 3 anos = 552 linhas em output.csv e censo_escolar.db
+[2026-11-30 10:36:24] Carregar: OK - 0.154s
+[2026-11-30 10:36:24] ----- Fim: Censo Escolar CE [2022, 2023, 2024] (13.699s) -----

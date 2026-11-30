@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipeline-tea-censo-escolar"
+version = "1.0.0"
+description = "Pipeline de dados: alunos com TEA nas escolas do Ceará (Censo Escolar / INEP)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.24",
+    "requests>=2.31",
+    "python-calamine>=0.2",
+    "truststore>=0.9",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["tasks", "utils"]
+py-modules = ["config", "exceptions", "task", "pipeline", "main"]
