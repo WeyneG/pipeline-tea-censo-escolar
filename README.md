@@ -1,5 +1,13 @@
 # Pipeline de dados: alunos com TEA nas escolas do Ceará
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Requests](https://img.shields.io/badge/Requests-2.31%2B-FFD43B?style=for-the-badge&logo=python&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
 Projeto da disciplina de Linguagens de Programação, Pós-graduação em Engenharia de Dados (UNIFOR).
 Professor: Ms. Alex Lima.
 
@@ -152,20 +160,20 @@ Tarefa Carregar finalizada com sucesso.
 | `pct_escolas_inclusivas_sem_aee` | % das escolas com educação especial que não têm sala de AEE |
 | `pct_escolas_acessiveis` | % das escolas com algum recurso de acessibilidade |
 
-## Conceitos aplicados (relação com as aulas)
+## Conceitos aplicados
 
-| Conceito | Onde está no projeto | Aula |
-|---|---|---|
-| Classe abstrata (`ABC`, `@abstractmethod`) | `Task` (task.py) e `FonteDados` (tasks/fontes.py) | 03 e 05 |
-| Herança e polimorfismo | 3 tarefas herdam de `Task`; 2 fontes herdam de `FonteDados`, cada uma com seu `extrair()` | 03 |
-| Composição | `Pipeline` guarda e executa uma lista de tarefas | 03 |
-| Hierarquia de exceções | `PipelineError` → `ExtracaoError`, `TransformacaoError`, `CargaError` (exceptions.py) | 03 |
-| `raise`, `try/except`, encadeamento | erros de cada etapa sobem com `raise ... from erro` e são tratados no `main.py` | 03 |
-| Decorator | `@registrar_execucao` (status, tempo com `perf_counter` e log) e `@retry(tentativas, espera)` | 03 e 04 |
-| Padrão Strategy | fontes de dados criadas no `main.py` e passadas para a `ExtrairTask` | 03 |
-| SOLID | uma responsabilidade por classe (S); nova fonte = nova subclasse, sem mexer na tarefa (O); tarefa depende da abstração `FonteDados` (D) | 03 |
-| Logging em arquivo | `logging.basicConfig(filename=...)` configurado no programa consumidor (`main.py`) | 03 e 04 |
-| Módulos e pacotes | pacotes `tasks` e `utils`, com `__init__.py` expondo a interface pública (`__all__`, `__version__`) e importações relativas | 04 e 05 |
-| Distribuição instalável | `pyproject.toml` + `pip install -e .` | 04 |
-| Variáveis de projeto | `config.py` com caminhos, anos, URLs e colunas; caminhos a partir de `__file__` | 05 |
-| `if __name__ == "__main__"` | `main.py` | 04 e 05 |
+- **Orientação a objetos:** classes abstratas `Task` e `FonteDados` (com `ABC` e `@abstractmethod`),
+  herança nas três tarefas e nas duas fontes, polimorfismo (cada fonte implementa o seu `extrair()`)
+  e composição (a `Pipeline` guarda e executa as tarefas).
+- **Tratamento de exceções:** hierarquia própria (`PipelineError` → `ExtracaoError`,
+  `TransformacaoError`, `CargaError`), com `raise ... from erro` para manter a causa original e
+  tratamento centralizado no `main.py`.
+- **Decorators:** `@registrar_execucao` (status, tempo de execução e log de cada tarefa) e
+  `@retry(tentativas, espera)` (novas tentativas de download em caso de falha de conexão).
+- **Padrões de projeto:** Strategy (as fontes de dados são criadas no `main.py` e passadas para a
+  `ExtrairTask`) e princípios SOLID (uma responsabilidade por classe; nova fonte = nova subclasse,
+  sem alterar a tarefa).
+- **Módulos e pacotes:** pacotes `tasks` e `utils`, com `__init__.py` definindo a interface pública
+  (`__all__`), configurações centralizadas em `config.py` e `pyproject.toml` para instalação.
+- **Logs em arquivo:** `logging` configurado no `main.py`, registrando status e tempo de cada
+  execução em `logs/execucao.log`.
